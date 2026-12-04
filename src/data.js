@@ -499,215 +499,215 @@ const LINKS = [
 // date: "YYYY", "YYYY-MM" or "YYYY-MM-DD"; null = time unknown.
 const EVENTS = [
   // ---- S1E1 ----
-  {ep:"1.1", w:"A", d:"2019-06-21", t:"Michael Kahnwald hangs himself in his attic. He leaves a sealed letter: not to be opened before November 4, 22:13.", who:["michael"]},
+  {ep:"1.1", w:"A", d:"2019-06-21", t:"Michael Kahnwald hangs himself in the attic. Leaves a sealed letter: don't open till Nov 4, 22:13.", who:["michael"]},
   {ep:"1.1", w:"A", d:"2019-10-22", t:"Erik Obendorf goes missing.", who:["erik"]},
-  {ep:"1.1", w:"A", d:"2019-11-04", t:"Jonas returns to school after two months away. Martha is now with Bartosz.", who:["jonas","martha","bartosz"]},
-  {ep:"1.1", w:"A", d:"2019-11-04", t:"Jana tells Ulrich she saw a dark figure in the forest and found a Raider wrapper, Mads's favourite: everything is repeating itself.", who:["jana","ulrich","mads"]},
-  {ep:"1.1", w:"A", d:"2019-11-04", t:"At night the teens look for Erik's stash at the caves. A roar, flickering lights, and Mikkel is gone.", who:["jonas","martha","magnus","bartosz","franziska","mikkel"]},
-  {ep:"1.1", w:"A", d:"2019-11-04", t:"At 22:13 Ines opens Michael's letter, and cries.", who:["ines"]},
-  {ep:"1.1", w:"A", d:"2019-11-05", t:"Police fear Mikkel was taken by whoever took Erik.", who:["mikkel","ulrich","charlotte"], until:"1.2", later:"Mikkel walked out of the caves in 1986."},
-  {ep:"1.1", w:"A", d:"2019-11-05", t:"A boy's body is found in the forest: burned eyes, ruptured ears, 1980s clothes and a Walkman. It isn't Mikkel.", who:["ulrich","charlotte"]},
-  {ep:"1.1", w:"A", d:"1986", t:"Ulrich's brother Mads disappears. He is never found.", who:["mads","ulrich"]},
-  {ep:"1.1", w:"A", d:null, t:"Somewhere, a hooded figure straps Erik into a chair; a coin on a red cord goes around his neck.", who:["erik","kidnapper"], until:"1.7", later:"This is 1986: Helge Doppler's bunker room."},
+  {ep:"1.1", w:"A", d:"2019-11-04", t:"Jonas is back at school after two months away. Martha is now with Bartosz. Ouch.", who:["jonas","martha","bartosz"]},
+  {ep:"1.1", w:"A", d:"2019-11-04", t:"Jana tells Ulrich she saw a dark figure in the forest and found a Raider wrapper, Mads's favourite. Everything is repeating itself, she says.", who:["jana","ulrich","mads"]},
+  {ep:"1.1", w:"A", d:"2019-11-04", t:"The teens go looking for Erik's stash in the caves. Something roars, the torches flicker, everyone runs. Mikkel's gone.", who:["jonas","martha","magnus","bartosz","franziska","mikkel"]},
+  {ep:"1.1", w:"A", d:"2019-11-04", t:"22:13 on the dot: Ines opens Michael's letter and cries.", who:["ines"]},
+  {ep:"1.1", w:"A", d:"2019-11-05", t:"Police think whoever took Erik took Mikkel too.", who:["mikkel","ulrich","charlotte"], until:"1.2", later:"Mikkel walked out of the caves... in 1986."},
+  {ep:"1.1", w:"A", d:"2019-11-05", t:"Dead kid in the forest. Burned-out eyes, wrecked ears, 80s clothes, a Walkman. Not Mikkel.", who:["ulrich","charlotte"]},
+  {ep:"1.1", w:"A", d:"1986", t:"Ulrich's little brother Mads vanishes. He's never found.", who:["mads","ulrich"]},
+  {ep:"1.1", w:"A", d:null, t:"Somewhere, a hooded figure straps Erik into a creepy chair and hangs a coin on a red cord round his neck.", who:["erik","kidnapper"], until:"1.7", later:"This is 1986: 1986 Helge's bunker room."},
 
   // ---- S1E2 ----
-  {ep:"1.2", w:"A", d:"2019-11-05", t:"A stranger checks into the Waldhotel, room 8, and covers the walls with notes on time and black holes.", who:["stranger","regina"]},
-  {ep:"1.2", w:"A", d:"2019-11-05", t:"Ulrich finds a sealed steel door in the caves with a radiation sign. Aleksander blocks a search of the plant.", who:["ulrich","aleksander"]},
-  {ep:"1.2", w:"A", d:"2019-11-05", t:"Jonas finds his father's cave map hidden behind a loose board in the attic ceiling. In his room he later finds a note: \"Where is the crossing?\"", who:["jonas","michael"]},
-  {ep:"1.2", w:"A", d:"2019-11-05", t:"Tronte gives two different stories about the night Mikkel vanished: he couldn't sleep and went into the garden, then that he went to the petrol station for cord.", who:["tronte","jana"], until:"1.10", later:"He was helping Peter with Mads's body, on Claudia's orders."},
-  {ep:"1.2", w:"A", d:"2019-11-05", t:"The Stranger changes a newspaper headline from \"Where\" to \"When\".", who:["stranger"]},
-  {ep:"1.2", w:"A", d:"1986-11-05", t:"Mikkel walks out of the caves into 1986. Teen Ulrich slams the door on him. The paper's lead story is Chernobyl.", who:["mikkel","ulrich"]},
+  {ep:"1.2", w:"A", d:"2019-11-05", t:"A scarred Stranger checks into the Waldhotel, room 8, and wallpapers it with notes about time and black holes.", who:["stranger","regina"]},
+  {ep:"1.2", w:"A", d:"2019-11-05", t:"Ulrich finds a steel door in the caves with a radiation sign on it. Aleksander blocks any search of the plant.", who:["ulrich","aleksander"]},
+  {ep:"1.2", w:"A", d:"2019-11-05", t:"Jonas finds his dad's cave map behind a loose board in the attic ceiling. Later a note turns up in his room: \"Where is the crossing?\"", who:["jonas","michael"]},
+  {ep:"1.2", w:"A", d:"2019-11-05", t:"Tronte gives two different alibis for the night Mikkel vanished: first he couldn't sleep and went into the garden, then he went to the petrol station for cord. Pick one, Tronte.", who:["tronte","jana"], until:"1.10", later:"He was helping Peter with Mads's body, on Claudia's orders."},
+  {ep:"1.2", w:"A", d:"2019-11-05", t:"The Stranger changes a newspaper headline from \"Where\" to \"When\". Subtle.", who:["stranger"]},
+  {ep:"1.2", w:"A", d:"1986-11-05", t:"Mikkel walks out of the caves... into 1986. Teen Ulrich slams the door on him. The paper's big story: Chernobyl.", who:["mikkel","ulrich"]},
 
   // ---- S1E3 ----
-  {ep:"1.3", w:"A", d:"1986-08", t:"A late-summer incident at the plant is covered up.", who:["bernd"]},
-  {ep:"1.3", w:"A", d:"1986-11-05", t:"Mikkel visits his grandmother Jana, who is grieving Mads, and meets teen Hannah and Katharina.", who:["mikkel","jana","hannah","katharina"]},
-  {ep:"1.3", w:"A", d:"1986-11-05", t:"Claudia Tiedemann becomes plant director. Bernd Doppler hands her a key to yellow barrels hidden in the caves.", who:["claudia","bernd"]},
-  {ep:"1.3", w:"A", d:"1986-11-05", t:"Tronte, a journalist, begs Claudia to keep their affair going. She refuses.", who:["tronte","claudia"]},
-  {ep:"1.3", w:"A", d:"1986-11-05", t:"Egon Tiedemann suspects teen Ulrich hurt the boy. Nurse Ines cares for Mikkel.", who:["egon","ulrich","ines","mikkel"]},
-  {ep:"1.3", w:"A", d:"1986-11-05", t:"Dead birds fall and 33 sheep die on Hermann Albers's farm. Through the passage, Mikkel (1986) and Ulrich (2019) hear each other.", who:["mikkel","ulrich","hermann"]},
-  {ep:"1.3", w:"A", d:"1986-11-05", t:"Old clockmaker H.G. Tannhaus finishes a brass device identical to the Stranger's.", who:["tannhaus"]},
+  {ep:"1.3", w:"A", d:"1986-08", t:"A late-summer \"incident\" at the plant gets quietly covered up.", who:["bernd"]},
+  {ep:"1.3", w:"A", d:"1986-11-05", t:"Mikkel drops in on his grandma Jana, who's grieving Mads, and meets teen Hannah and Katharina.", who:["mikkel","jana","hannah","katharina"]},
+  {ep:"1.3", w:"A", d:"1986-11-05", t:"1986 Claudia takes over the plant. Bernd Doppler hands her the key to yellow barrels hidden in the caves.", who:["claudia","bernd"]},
+  {ep:"1.3", w:"A", d:"1986-11-05", t:"Tronte, a journalist, begs Claudia to keep their affair going. She says no.", who:["tronte","claudia"]},
+  {ep:"1.3", w:"A", d:"1986-11-05", t:"Egon Tiedemann decides teen Ulrich must have hurt the boy. Nurse Ines looks after Mikkel.", who:["egon","ulrich","ines","mikkel"]},
+  {ep:"1.3", w:"A", d:"1986-11-05", t:"Birds fall dead and 33 sheep die on Hermann Albers's farm. Through the passage, Mikkel (1986) and Ulrich (2019) can hear each other. Brutal.", who:["mikkel","ulrich","hermann"]},
+  {ep:"1.3", w:"A", d:"1986-11-05", t:"Old clockmaker H.G. Tannhaus finishes a brass gadget that's identical to the Stranger's.", who:["tannhaus"]},
 
   // ---- S1E4 ----
-  {ep:"1.4", w:"A", d:"2019-11-06", t:"Charlotte finds a wildlife-camera shot of Peter's car near the caves the night Mikkel vanished. Peter lied.", who:["charlotte","peter"], until:"1.10", later:"Peter was at the bunker, where Mads's body fell through a flash of light."},
-  {ep:"1.4", w:"A", d:"2019-11-06", t:"A man called Noah gives Elisabeth a pocket watch engraved \"For Charlotte\".", who:["elisabeth","noah","charlotte"]},
-  {ep:"1.4", w:"A", d:"2019-11-06", t:"Magnus finds Franziska's secret cash; they sleep together.", who:["magnus","franziska"]},
-  {ep:"1.4", w:"A", d:"2019-11-07", t:"A hooded man stops Yasin: \"Noah sent me.\"", who:["yasin","kidnapper"]},
+  {ep:"1.4", w:"A", d:"2019-11-06", t:"Charlotte finds a wildlife-camera shot of Peter's car near the caves the night Mikkel vanished. Peter lied.", who:["charlotte","peter"], until:"1.10", later:"Peter was at the bunker, where Mads's body dropped through a flash of light."},
+  {ep:"1.4", w:"A", d:"2019-11-06", t:"A man called Noah gives Elisabeth a pocket watch engraved \"For Charlotte\". Creepy.", who:["elisabeth","noah","charlotte"]},
+  {ep:"1.4", w:"A", d:"2019-11-06", t:"Magnus finds Franziska's secret cash. They sleep together instead of fighting about it.", who:["magnus","franziska"]},
+  {ep:"1.4", w:"A", d:"2019-11-07", t:"A hooded man stops Yasin on the way to school: \"Noah sent me.\"", who:["yasin","kidnapper"]},
 
   // ---- S1E5 ----
   {ep:"1.5", w:"A", d:"2019-11-07", t:"Yasin Friese is reported missing.", who:["yasin"]},
-  {ep:"1.5", w:"A", d:"1986-11-07", t:"A priest named Noah visits Mikkel in hospital.", who:["noah","mikkel"]},
-  {ep:"1.5", w:"A", d:"1986-11-07", t:"Teen Hannah tells police Ulrich raped Katharina. Egon arrests him.", who:["hannah","ulrich","egon","katharina"]},
+  {ep:"1.5", w:"A", d:"1986-11-07", t:"A priest named Noah visits Mikkel in hospital to chat about God and the Big Bang.", who:["noah","mikkel"]},
+  {ep:"1.5", w:"A", d:"1986-11-07", t:"Teen Hannah tells police Ulrich raped Katharina. Egon arrests him. Yikes.", who:["hannah","ulrich","egon","katharina"]},
   {ep:"1.5", w:"A", d:"2019-11-07", t:"Ulrich ends his affair with Hannah.", who:["ulrich","hannah"]},
   {ep:"1.5", w:"A", d:"2019-11-07", t:"Bartosz gets into Noah's car. Jonas and Martha kiss.", who:["bartosz","noah","jonas","martha"]},
-  {ep:"1.5", w:"A", d:"2019-11-07", t:"Via Regina, the Stranger gives Jonas a package with Michael's letter: Michael was Mikkel, who fell from 2019 into 1986.", who:["stranger","jonas","michael","mikkel"]},
-  {ep:"1.5", w:"A", d:"1986-11-07", t:"The Stranger visits Tannhaus to talk about time.", who:["stranger","tannhaus"]},
+  {ep:"1.5", w:"A", d:"2019-11-07", t:"Through Regina, the Stranger gets Jonas a package with Michael's letter. The bombshell: Michael WAS Mikkel, who fell from 2019 into 1986.", who:["stranger","jonas","michael","mikkel"]},
+  {ep:"1.5", w:"A", d:"1986-11-07", t:"The Stranger drops by Tannhaus's shop to talk about time.", who:["stranger","tannhaus"]},
 
   // ---- S1E6 ----
-  {ep:"1.6", w:"A", d:"1986", t:"Teen Ulrich and Katharina tie Regina to a tree by the caves and leave her. She screams at something.", who:["ulrich","katharina","regina"]},
-  {ep:"1.6", w:"A", d:"2019-11-08", t:"Ulrich learns Tronte was with Claudia the night Mads vanished, and that Regina was the last to see Mads.", who:["ulrich","tronte","claudia","regina","jana"]},
+  {ep:"1.6", w:"A", d:"1986", t:"Teen Ulrich and Katharina tie Regina to a tree by the caves and leave her there. She screams at something in the dark.", who:["ulrich","katharina","regina"]},
+  {ep:"1.6", w:"A", d:"2019-11-08", t:"Ulrich finds out Tronte was with Claudia the night Mads vanished, and that Regina was the last to see Mads.", who:["ulrich","tronte","claudia","regina","jana"]},
   {ep:"1.6", w:"A", d:"2019-11-08", t:"Regina's cancer has spread.", who:["regina","aleksander"]},
-  {ep:"1.6", w:"A", d:"2019-11-08", t:"Jonas follows a red thread to a door marked \"Sic Mundus Creatus Est\" and goes through.", who:["jonas"]},
-  {ep:"1.6", w:"A", d:"1986-11-08", t:"Jonas arrives in 1986. Teen Hannah and her father give him a lift.", who:["jonas","hannah","sebastian"]},
-  {ep:"1.6", w:"A", d:"2019-11-08", t:"Ulrich identifies the dead boy as his brother Mads.", who:["ulrich","mads"]},
+  {ep:"1.6", w:"A", d:"2019-11-08", t:"Jonas follows a red thread to a door marked \"Sic Mundus Creatus Est\" and walks through.", who:["jonas"]},
+  {ep:"1.6", w:"A", d:"1986-11-08", t:"Jonas comes out in 1986. Teen Hannah and her dad give him a lift.", who:["jonas","hannah","sebastian"]},
+  {ep:"1.6", w:"A", d:"2019-11-08", t:"Ulrich realizes the dead boy is his brother Mads. Not a day older.", who:["ulrich","mads"]},
 
   // ---- S1E7 ----
-  {ep:"1.7", w:"A", d:"1986-11-09", t:"In 1986 Jonas finds Mikkel in hospital. The Stranger warns him: take Mikkel back and you erase yourself.", who:["jonas","mikkel","stranger","regina"]},
-  {ep:"1.7", w:"A", d:"1986-11", t:"Helge Doppler is the kidnapper. Working with Noah, he takes boys through the bunker and drags Mads's body into the forest.", who:["helge","noah","mads","kidnapper"]},
-  {ep:"1.7", w:"A", d:"2019-11-09", t:"Ulrich is suspended after confronting old Helge. Charlotte finds the caves run under the forest road, near the Doppler cabin.", who:["ulrich","helge","charlotte"]},
-  {ep:"1.7", w:"A", d:"2019-11-09", t:"Noah chalks two dates on the bunker wall: 5.11.1953 and 9.11.1953. Ulrich chases Helge into the caves.", who:["noah","ulrich","helge"]},
+  {ep:"1.7", w:"A", d:"1986-11-09", t:"Jonas finds Mikkel in the 1986 hospital. The Stranger stops him: take Mikkel home and you erase yourself.", who:["jonas","mikkel","stranger","regina"]},
+  {ep:"1.7", w:"A", d:"1986-11", t:"Plot twist: 1986 Helge is the kidnapper. Working with Noah, he takes boys through the bunker, and he's the one who dumps Mads's body in the forest.", who:["helge","noah","mads","kidnapper"]},
+  {ep:"1.7", w:"A", d:"2019-11-09", t:"Ulrich goes after Old Helge and gets suspended. Charlotte finds out the caves run under the forest road, near the Doppler cabin.", who:["ulrich","helge","charlotte"]},
+  {ep:"1.7", w:"A", d:"2019-11-09", t:"Noah chalks two dates on the bunker wall: 5.11.1953 and 9.11.1953. Ulrich chases Old Helge into the caves.", who:["noah","ulrich","helge"]},
 
   // ---- S1E8 ----
-  {ep:"1.8", w:"A", d:"1953-11-10", t:"Two dead boys found at the future plant site: burned eyes, 1986 coins on red cords, clothes made in China.", who:["egon","daniel"]},
-  {ep:"1.8", w:"A", d:"1953-11-10", t:"Ulrich lands in 1953. He meets Agnes and her boy Tronte, his father, and young Jana, his mother.", who:["ulrich","agnes","tronte","jana"]},
-  {ep:"1.8", w:"A", d:"1953-11-10", t:"The Tiedemanns' dog Gretchen runs into the caves.", who:["claudia","tronte","egon"]},
-  {ep:"1.8", w:"A", d:"1953-11-10", t:"Ulrich beats young Helge with a rock and leaves him in the bunker, hoping to stop the killings.", who:["ulrich","helge"]},
-  {ep:"1.8", w:"A", d:"1953-11-10", t:"Tannhaus finds Ulrich's forgotten jacket. In it is a smartphone with a 2019 photo.", who:["tannhaus","ulrich"]},
-  {ep:"1.8", w:"A", d:"1986-11-10", t:"The Stranger tells Tannhaus he came from the future and wants to destroy the wormhole. He shows a broken device with Tannhaus's initials.", who:["stranger","tannhaus"]},
+  {ep:"1.8", w:"A", d:"1953-11-10", t:"Two dead boys at the future plant site: burned eyes, 1986 coins on red cords, clothes made in China. In 1953.", who:["egon","daniel"]},
+  {ep:"1.8", w:"A", d:"1953-11-10", t:"Ulrich lands in 1953. He meets Agnes and her little boy Tronte (his dad!) and young Jana (his mum!).", who:["ulrich","agnes","tronte","jana"]},
+  {ep:"1.8", w:"A", d:"1953-11-10", t:"The Tiedemanns' dog Gretchen runs off into the caves.", who:["claudia","tronte","egon"]},
+  {ep:"1.8", w:"A", d:"1953-11-10", t:"Ulrich beats young Helge with a rock and leaves him in the bunker, hoping to stop the killings before they start. Dark, Ulrich.", who:["ulrich","helge"]},
+  {ep:"1.8", w:"A", d:"1953-11-10", t:"Young Tannhaus finds Ulrich's forgotten jacket. Inside: a smartphone with a 2019 photo on it.", who:["tannhaus","ulrich"]},
+  {ep:"1.8", w:"A", d:"1986-11-10", t:"The Stranger tells Tannhaus he's from the future and wants to blow up the wormhole. He shows him a broken gadget with Tannhaus's own initials on it.", who:["stranger","tannhaus"]},
 
   // ---- S1E9 ----
   {ep:"1.9", w:"A", d:"1953-11-11", t:"Egon arrests Ulrich. Greta confesses to Pastor Noah that she never wanted Helge.", who:["egon","ulrich","noah","greta"]},
-  {ep:"1.9", w:"A", d:"1986-11-11", t:"A wounded man buries a gun and passports for \"Boris Niewald\" and \"Aleksander Köhler\". Hannah watches. Regina tends to him.", who:["aleksander","hannah","regina"]},
-  {ep:"1.9", w:"A", d:"1986-11-11", t:"Bernd tells Claudia the summer incident leaked radiation. She hires Aleksander, who seals the cave door.", who:["bernd","claudia","aleksander"]},
+  {ep:"1.9", w:"A", d:"1986-11-11", t:"A wounded guy buries a gun and two passports, \"Boris Niewald\" and \"Aleksander Köhler\". Hannah sees the whole thing. Regina patches him up.", who:["aleksander","hannah","regina"]},
+  {ep:"1.9", w:"A", d:"1986-11-11", t:"Bernd admits the summer incident leaked radiation. Claudia hires Aleksander, who seals the cave door.", who:["bernd","claudia","aleksander"]},
   {ep:"1.9", w:"A", d:"2019-11-11", t:"Hannah blackmails Aleksander into destroying Ulrich.", who:["hannah","aleksander"]},
-  {ep:"1.9", w:"A", d:"2019-11-11", t:"Jonas ends things with Martha. The Stranger opens a yellow barrel.", who:["jonas","martha","stranger"]},
-  {ep:"1.9", w:"A", d:"1953", t:"An elderly woman asks young Tannhaus to build a time machine.", who:["tannhaus"]},
+  {ep:"1.9", w:"A", d:"2019-11-11", t:"Jonas breaks it off with Martha. The Stranger cracks open a yellow barrel.", who:["jonas","martha","stranger"]},
+  {ep:"1.9", w:"A", d:"1953", t:"An old woman asks young Tannhaus to build her a time machine. No big deal.", who:["tannhaus"]},
 
   // ---- S1E10 ----
-  {ep:"1.10", w:"A", d:"2019-11-04", t:"That night, in the bunker, Peter sees a flash and a boy's body falls through: Mads. Tronte and an old woman named Claudia have him place it where it \"must be found\".", who:["peter","tronte","oldclaudia","mads"]},
+  {ep:"1.10", w:"A", d:"2019-11-04", t:"Same night, in the bunker: Peter sees a flash and a boy's body drops out of nowhere. Mads. Tronte and an old woman named Claudia tell him to put it where it \"must be found\".", who:["peter","tronte","oldclaudia","mads"]},
   {ep:"1.10", w:"A", d:"2019-11-09", t:"Jonas burns Michael's letter.", who:["jonas"]},
-  {ep:"1.10", w:"A", d:"2019-11-12", t:"Charlotte finds a 1953 newspaper: Ulrich's photo, as a suspected child murderer.", who:["charlotte","ulrich"]},
-  {ep:"1.10", w:"A", d:"1953-11-12", t:"Egon interrogates and beats Ulrich.", who:["egon","ulrich"]},
-  {ep:"1.10", w:"A", d:"1986-11-12", t:"Old Helge, from 2019, tries to stop his younger self. Their cars collide and old Helge dies.", who:["helge"]},
-  {ep:"1.10", w:"A", d:"1986-11-12", t:"Helge straps Jonas into the chair. The Stranger reveals he is Jonas, from the future.", who:["jonas","helge","noah","stranger"]},
-  {ep:"1.10", w:"A", d:"2019-11-12", t:"The Stranger loads Cesium-137 from the plant's barrels into his device at Tannhaus's shop, to destroy the wormhole.", who:["stranger"], until:"2.1", later:"It only closed the passage. He's stuck."},
-  {ep:"1.10", w:"A", d:"2019-11-12", t:"Noah tells Bartosz that Claudia is his enemy and recruits him.", who:["noah","bartosz","oldclaudia"]},
-  {ep:"1.10", w:"A", d:"1986-11-12", t:"Ines adopts Mikkel and names him Michael Kahnwald.", who:["ines","mikkel","michael"]},
-  {ep:"1.10", w:"A", d:"1986-11-12", t:"A wormhole opens. Jonas (1986) and young Helge (1953) reach for each other: Helge lands in 1986, Jonas in 2052.", who:["jonas","helge"]},
-  {ep:"1.10", w:"A", d:"2052", t:"Jonas finds a ruined, radioactive Winden. A masked soldier knocks him out: \"Welcome to the future.\"", who:["jonas","soldier"]},
+  {ep:"1.10", w:"A", d:"2019-11-12", t:"Charlotte finds a 1953 newspaper with Ulrich's photo in it, as a suspected child killer.", who:["charlotte","ulrich"]},
+  {ep:"1.10", w:"A", d:"1953-11-12", t:"Egon interrogates Ulrich, and beats him.", who:["egon","ulrich"]},
+  {ep:"1.10", w:"A", d:"1986-11-12", t:"Old Helge goes back to stop his younger self. Their cars smash into each other and Old Helge dies.", who:["helge"]},
+  {ep:"1.10", w:"A", d:"1986-11-12", t:"Helge straps Jonas into the chair. The Stranger reveals he's Jonas, from the future.", who:["jonas","helge","noah","stranger"]},
+  {ep:"1.10", w:"A", d:"2019-11-12", t:"The Stranger loads Cesium-137 from the plant's barrels into his gadget at Tannhaus's shop, to blow up the wormhole.", who:["stranger"], until:"2.1", later:"It only closed the passage. Now he's stuck."},
+  {ep:"1.10", w:"A", d:"2019-11-12", t:"Noah tells Bartosz that Claudia is the enemy and signs him up.", who:["noah","bartosz","oldclaudia"]},
+  {ep:"1.10", w:"A", d:"1986-11-12", t:"Ines adopts Mikkel and names him Michael Kahnwald. So that's how that happened.", who:["ines","mikkel","michael"]},
+  {ep:"1.10", w:"A", d:"1986-11-12", t:"A wormhole tears open. Jonas (1986) and young Helge (1953) reach for each other and swap: Helge lands in 1986, Jonas in 2052.", who:["jonas","helge"]},
+  {ep:"1.10", w:"A", d:"2052", t:"Jonas wakes up in a ruined, radioactive Winden. A masked soldier knocks him out: \"Welcome to the future.\"", who:["jonas","soldier"]},
 
   // ---- S2E1 ----
-  {ep:"2.1", w:"A", d:"1921-06-21", t:"In the caves, young Noah kills an older Sic Mundus man with a pickaxe.", who:["noah"]},
-  {ep:"2.1", w:"A", d:"2020-06-21", t:"Six months on, a task force under Clausen comes to Winden. Regina is refusing hospital care.", who:["clausen","charlotte","regina"]},
-  {ep:"2.1", w:"A", d:"2020-06-21", t:"The Stranger stops Hannah's suicide attempt and shows her he is Jonas.", who:["stranger","hannah"]},
-  {ep:"2.1", w:"A", d:"2020-06", t:"Elisabeth spots Noah in an old photo; Charlotte sees it's dated January 8, 1921. He hasn't aged.", who:["charlotte","elisabeth","noah"]},
-  {ep:"2.1", w:"A", d:"2020-06", t:"Adam tells Noah the apocalypse must happen.", who:["adam","noah"]},
-  {ep:"2.1", w:"A", d:"2020-06-27", t:"The notebook marks June 27, 2020: \"the beginning of the last cycle\", the apocalypse.", who:[], until:"2.8", later:"It happens."},
-  {ep:"2.1", w:"A", d:"2052", t:"Jonas hears Claudia's tapes about the God particle. Elisabeth Doppler leads the survivors.", who:["jonas","elisabeth","claudia"]},
+  {ep:"2.1", w:"A", d:"1921-06-21", t:"In the caves, young Noah kills an older Sic Mundus guy with a pickaxe.", who:["noah"]},
+  {ep:"2.1", w:"A", d:"2020-06-21", t:"Six months later. A task force led by Clausen comes to Winden. Regina won't go to hospital.", who:["clausen","charlotte","regina"]},
+  {ep:"2.1", w:"A", d:"2020-06-21", t:"The Stranger stops Hannah from shooting herself and shows her he's Jonas. Her son. Grown up.", who:["stranger","hannah"]},
+  {ep:"2.1", w:"A", d:"2020-06", t:"Elisabeth spots Noah in an old photo; Charlotte sees it's dated January 8, 1921. He hasn't aged a day.", who:["charlotte","elisabeth","noah"]},
+  {ep:"2.1", w:"A", d:"2020-06", t:"Adam tells Noah the apocalypse has to happen.", who:["adam","noah"]},
+  {ep:"2.1", w:"A", d:"2020-06-27", t:"The notebook circles June 27, 2020: \"the beginning of the last cycle\". Aka: the end of the world.", who:[], until:"2.8", later:"Yep. It happens."},
+  {ep:"2.1", w:"A", d:"2052", t:"Jonas hears Claudia's tapes about the God particle. Elisabeth Doppler runs what's left of the survivors.", who:["jonas","elisabeth","claudia"]},
 
   // ---- S2E2 ----
-  {ep:"2.2", w:"A", d:"2053-06-21", t:"Jonas tries to stabilize the God particle; the diesel runs out.", who:["jonas"]},
-  {ep:"2.2", w:"A", d:"1987-06-22", t:"An old woman reclaims Gretchen and tells the 1987 Claudia she is her future self. Stop Adam.", who:["claudia","oldclaudia"]},
-  {ep:"2.2", w:"A", d:"1987-06-22", t:"Egon, dying of cancer, visits \"the Inspector\": the man who attacked Helge in 1953, now old in an asylum.", who:["egon","ulrich"]},
-  {ep:"2.2", w:"A", d:"1987-06-22", t:"Hannah and the Stranger go to 1987 and watch Mikkel at dinner with Ines.", who:["hannah","stranger","mikkel","ines"]},
+  {ep:"2.2", w:"A", d:"2053-06-21", t:"Jonas tries to keep the God particle stable. The diesel runs out.", who:["jonas"]},
+  {ep:"2.2", w:"A", d:"1987-06-22", t:"An old woman picks up Gretchen and tells 1987 Claudia she's her future self. Her advice: stop Adam.", who:["claudia","oldclaudia"]},
+  {ep:"2.2", w:"A", d:"1987-06-22", t:"Egon, sick with cancer, visits \"the Inspector\": the man who attacked Helge in 1953, now old and locked in an asylum.", who:["egon","ulrich"]},
+  {ep:"2.2", w:"A", d:"1987-06-22", t:"Hannah and the Stranger go to 1987 and watch Mikkel eat dinner with Ines.", who:["hannah","stranger","mikkel","ines"]},
   {ep:"2.2", w:"A", d:"1987-06-22", t:"Regina is engaged to Aleksander.", who:["regina","aleksander"]},
-  {ep:"2.2", w:"A", d:"2053-06-22", t:"Elisabeth's people catch Jonas in the forbidden zone. A girl, Silja, secretly frees him. He refuels the particle and steps in.", who:["jonas","elisabeth","silja"]},
-  {ep:"2.2", w:"A", d:"1987-06-22", t:"Claudia digs up a time machine her older self buried in 1954.", who:["claudia"]},
+  {ep:"2.2", w:"A", d:"2053-06-22", t:"Elisabeth's people catch Jonas in the forbidden zone. A girl, Silja, quietly lets him go. He refuels the particle and steps in.", who:["jonas","elisabeth","silja"]},
+  {ep:"2.2", w:"A", d:"1987-06-22", t:"1987 Claudia digs up a time machine her older self buried back in 1954.", who:["claudia"]},
 
   // ---- S2E3 ----
-  {ep:"2.3", w:"A", d:"1954-06-23", t:"Helge, missing seven months, walks home and won't speak.", who:["helge","greta"]},
+  {ep:"2.3", w:"A", d:"1954-06-23", t:"Helge, missing for seven months, walks home and won't say a word.", who:["helge","greta"]},
   {ep:"2.3", w:"A", d:"1954-06-23", t:"Agnes and Doris share an intimate moment.", who:["agnes","doris"]},
-  {ep:"2.3", w:"A", d:"1987-06-23", t:"Old Ulrich tells Egon who he is. Egon reads a 1986 interview where the boy named Ulrich as his father.", who:["ulrich","egon","michael"]},
+  {ep:"2.3", w:"A", d:"1987-06-23", t:"Old Ulrich tells Egon exactly who he is. Egon reads a 1986 interview where the boy named Ulrich as his dad.", who:["ulrich","egon","michael"]},
   {ep:"2.3", w:"A", d:"1987-06-23", t:"Tannhaus tells Claudia he's been waiting for her. His book existed before he wrote it.", who:["tannhaus","claudia"]},
-  {ep:"2.3", w:"A", d:"1954-06-23", t:"The old woman gives Tannhaus his book.", who:["oldclaudia","tannhaus"]},
-  {ep:"2.3", w:"A", d:"1954-06-23", t:"Noah shoots the older Claudia at the Doppler cabin. Her missing notebook pages mention Charlotte. He lies to Adam.", who:["noah","oldclaudia","agnes","adam"]},
-  {ep:"2.3", w:"A", d:"2020-06-23", t:"Claudia (from 1987) sees Regina in 2020, losing her hair.", who:["claudia","regina"]},
+  {ep:"2.3", w:"A", d:"1954-06-23", t:"The old woman gives Tannhaus his own book.", who:["oldclaudia","tannhaus"]},
+  {ep:"2.3", w:"A", d:"1954-06-23", t:"Noah shoots Old Claudia at the Doppler cabin. Her missing notebook pages mention Charlotte. He lies to Adam about it.", who:["noah","oldclaudia","agnes","adam"]},
+  {ep:"2.3", w:"A", d:"2020-06-23", t:"1987 Claudia pops into 2020 and sees Regina losing her hair.", who:["claudia","regina"]},
 
   // ---- S2E4 ----
   {ep:"2.4", w:"A", d:"1921-06-23", t:"Jonas collapses in a field in 1921. Two men carry him into town, where Erna gives him food and a room. Next day he meets young Noah.", who:["jonas","noah","agnes"]},
-  {ep:"2.4", w:"A", d:"2020-06-24", t:"Clausen confronts Aleksander about his old name, Köhler.", who:["clausen","aleksander"]},
-  {ep:"2.4", w:"A", d:"2020-06-24", t:"Claudia (from 1987) learns Egon died on June 26, 1987.", who:["claudia","egon"]},
+  {ep:"2.4", w:"A", d:"2020-06-24", t:"Clausen grills Aleksander about his old name, Köhler.", who:["clausen","aleksander"]},
+  {ep:"2.4", w:"A", d:"2020-06-24", t:"1987 Claudia learns Egon dies on June 26, 1987.", who:["claudia","egon"]},
   {ep:"2.4", w:"A", d:"2020-06-24", t:"Katharina learns Mikkel is alive in another time. A 1987 class photo proves it.", who:["katharina","mikkel","stranger"]},
-  {ep:"2.4", w:"A", d:"2020-06-24", t:"Martha, Magnus and Franziska take Bartosz's time machine.", who:["martha","magnus","franziska","bartosz"]},
-  {ep:"2.4", w:"A", d:"1921-06-24", t:"Beneath the church, Adam shows Jonas his scar: \"I am you.\"", who:["adam","jonas"]},
+  {ep:"2.4", w:"A", d:"2020-06-24", t:"Martha, Magnus and Franziska take Bartosz's time machine off him.", who:["martha","magnus","franziska","bartosz"]},
+  {ep:"2.4", w:"A", d:"1921-06-24", t:"Under the church, Adam shows Jonas his scar: \"I am you.\" Old Jonas. Sure.", who:["adam","jonas"]},
 
   // ---- S2E5 ----
-  {ep:"2.5", w:"A", d:"1921-06-25", t:"Adam offers Jonas a way to stop Michael's suicide.", who:["adam","jonas"], until:"2.6", later:"A lie. Jonas's visit causes the suicide."},
-  {ep:"2.5", w:"A", d:"1987-06-25", t:"Old Ulrich escapes and finds Mikkel. Ines drugs him and he's caught.", who:["ulrich","mikkel","ines","egon"]},
+  {ep:"2.5", w:"A", d:"1921-06-25", t:"Adam offers Jonas a way to stop Michael's suicide.", who:["adam","jonas"], until:"2.6", later:"A lie. Jonas's visit is what causes the suicide."},
+  {ep:"2.5", w:"A", d:"1987-06-25", t:"Old Ulrich breaks out and finds Mikkel. Ines drugs him and he's caught again.", who:["ulrich","mikkel","ines","egon"]},
   {ep:"2.5", w:"A", d:"1987-06-25", t:"Bernd's data shows the 1986 incident matches the Higgs mechanism.", who:["bernd","claudia"]},
-  {ep:"2.5", w:"A", d:"2020-06-25", t:"Charlotte tells the Stranger that Tannhaus isn't her real grandfather. Noah tells her he is her father.", who:["stranger","charlotte","noah","tannhaus"]},
-  {ep:"2.5", w:"A", d:"1987-06-25", t:"Martha, Magnus, Franziska and Bartosz arrive in 1987.", who:["martha","magnus","franziska","bartosz"]},
+  {ep:"2.5", w:"A", d:"2020-06-25", t:"Charlotte tells the Stranger that Tannhaus isn't really her grandad. Then Noah tells her he's her father.", who:["stranger","charlotte","noah","tannhaus"]},
+  {ep:"2.5", w:"A", d:"1987-06-25", t:"Martha, Magnus, Franziska and Bartosz pop out in 1987.", who:["martha","magnus","franziska","bartosz"]},
 
   // ---- S2E6 ----
-  {ep:"2.6", w:"A", d:"2019-06-20", t:"The day before Michael's death. Jonas, from 1921, tells Michael he knows he is Mikkel.", who:["jonas","michael"]},
-  {ep:"2.6", w:"A", d:"2019-06-20", t:"Michael says that on Nov 4, 2019 an older Jonas led him through the passage.", who:["michael","jonas"]},
-  {ep:"2.6", w:"A", d:"2019-06-20", t:"Claudia, now old, tells Jonas that Adam lied. She has seen a world without Jonas.", who:["claudia","jonas"]},
+  {ep:"2.6", w:"A", d:"2019-06-20", t:"The day before Michael dies. Jonas, fresh from 1921, tells Michael he knows he's Mikkel.", who:["jonas","michael"]},
+  {ep:"2.6", w:"A", d:"2019-06-20", t:"Michael says that on Nov 4, 2019, an older Jonas led him through the passage and told him to wait.", who:["michael","jonas"]},
+  {ep:"2.6", w:"A", d:"2019-06-20", t:"Old Claudia tells Jonas that Adam lied. She's seen a world without Jonas in it.", who:["claudia","jonas"]},
   {ep:"2.6", w:"A", d:"2019-06-20", t:"Young Jonas and Martha sleep together. On a swing, Ulrich and Hannah's affair begins.", who:["jonas","martha","ulrich","hannah"]},
-  {ep:"2.6", w:"A", d:"2019-06-20", t:"Michael writes his letter.", who:["michael"]},
+  {ep:"2.6", w:"A", d:"2019-06-20", t:"Michael writes his letter. Because of Jonas's visit. Of course.", who:["michael"]},
   {ep:"2.6", w:"A", d:"1921-06-25", t:"Adam holds Martha's St. Christopher medal. An older Magnus is with him.", who:["adam","magnus"]},
 
   // ---- S2E7 ----
   {ep:"2.7", w:"A", d:"1954-06-26", t:"Egon recognizes the dead old woman. Helge calls her \"the White Devil\".", who:["egon","oldclaudia","helge"]},
-  {ep:"2.7", w:"A", d:"1954-06-26", t:"Hannah arrives posing as Katharina, visits Ulrich in the asylum, and decides to stay.", who:["hannah","ulrich","egon"]},
-  {ep:"2.7", w:"A", d:"1987-06-26", t:"Egon dies after struggling with Claudia over a phone: \"You are the White Devil.\"", who:["egon","claudia"]},
-  {ep:"2.7", w:"A", d:"1987-06-26", t:"Jonas, a year older, finds Claudia. \"To the future.\"", who:["jonas","claudia"]},
-  {ep:"2.7", w:"A", d:"2020-06-26", t:"Clausen arrests Aleksander: the real Aleksander Köhler was his brother.", who:["clausen","aleksander"]},
-  {ep:"2.7", w:"A", d:"2020-06-26", t:"Martha learns the Stranger is Jonas. Katharina: Jonas is her nephew.", who:["martha","stranger","katharina"]},
+  {ep:"2.7", w:"A", d:"1954-06-26", t:"Hannah shows up calling herself Katharina, visits Ulrich in the asylum, and decides to stay.", who:["hannah","ulrich","egon"]},
+  {ep:"2.7", w:"A", d:"1987-06-26", t:"Egon dies after a struggle with Claudia over a phone. Last words: \"You are the White Devil.\"", who:["egon","claudia"]},
+  {ep:"2.7", w:"A", d:"1987-06-26", t:"Jonas, a year older, finds Claudia. Off they go, \"to the future\".", who:["jonas","claudia"]},
+  {ep:"2.7", w:"A", d:"2020-06-26", t:"Clausen arrests Aleksander: the real Aleksander Köhler was Clausen's brother.", who:["clausen","aleksander"]},
+  {ep:"2.7", w:"A", d:"2020-06-26", t:"Martha finds out the Stranger is Jonas. Katharina chimes in: Jonas is her nephew.", who:["martha","stranger","katharina"]},
 
   // ---- S2E8 ----
-  {ep:"2.8", w:"A", d:"1921-06-27", t:"Noah turns a gun on Adam. Adam: Charlotte is Elisabeth's daughter and her mother. Agnes shoots Noah.", who:["noah","adam","agnes","elisabeth","charlotte"]},
+  {ep:"2.8", w:"A", d:"1921-06-27", t:"Noah pulls a gun on Adam. Adam: Charlotte is Elisabeth's daughter AND her mother. Agnes shoots Noah.", who:["noah","adam","agnes","elisabeth","charlotte"]},
   {ep:"2.8", w:"A", d:"2020-06-27", t:"Elisabeth finds polaroids of herself, Noah and baby Charlotte.", who:["elisabeth","noah","charlotte"]},
-  {ep:"2.8", w:"A", d:"2020-06-27", t:"The Stranger locks Martha in the bunker. Claudia reunites with Regina and takes her away.", who:["stranger","martha","claudia","regina"]},
-  {ep:"2.8", w:"A", d:"2020-06-27", t:"Katharina enters the caves with the time machine.", who:["katharina"]},
+  {ep:"2.8", w:"A", d:"2020-06-27", t:"The Stranger locks Martha in the bunker. Claudia finds Regina and takes her away.", who:["stranger","martha","claudia","regina"]},
+  {ep:"2.8", w:"A", d:"2020-06-27", t:"Katharina heads into the caves with the time machine.", who:["katharina"]},
   {ep:"2.8", w:"A", d:"2020-06-27", t:"Adam shoots Martha in front of young Jonas.", who:["adam","martha","jonas"]},
-  {ep:"2.8", w:"A", d:"2020-06-27", t:"Another Martha appears: \"The question isn't when, but what world.\" She takes Jonas.", who:["martha_alt","jonas"]},
-  {ep:"2.8", w:"A", d:"2020-06-27", t:"The apocalypse. Elisabeth (2053) and Charlotte (2020) face each other through a portal.", who:["elisabeth","charlotte"]},
+  {ep:"2.8", w:"A", d:"2020-06-27", t:"Another Martha shows up, golden gadget in hand: \"The question isn't when, but what world.\" She takes Jonas.", who:["martha_alt","jonas"]},
+  {ep:"2.8", w:"A", d:"2020-06-27", t:"Apocalypse. Old Elisabeth (2053) and Charlotte (2020) stare at each other through a portal.", who:["elisabeth","charlotte"]},
 
   // ---- S3E1 ----
   {ep:"3.1", w:"A", d:"1987-09-21", t:"Three men with the same scar, at three ages, kill Bernd Doppler for the plant's master key.", who:["unknown","bernd"]},
-  {ep:"3.1", w:"B", d:"2019-11-04", t:"In the other Winden, Jonas was never born. Ulrich is married to a pregnant Hannah; Martha dates Kilian; Mikkel never vanished.", who:["jonas","martha_alt","ulrich","hannah","katharina"]},
-  {ep:"3.1", w:"B", d:"2019-11-04", t:"A dead boy, Mads, falls into the bunker in this world too.", who:["mads"]},
-  {ep:"3.1", w:"B", d:"2019-11-04", t:"An old woman with a scar tells Jonas this world will fall apart because of him and Martha.", who:["eva","jonas"]},
+  {ep:"3.1", w:"B", d:"2019-11-04", t:"In the other Winden, Jonas was never born. Ulrich is married to a pregnant Hannah, Martha dates Kilian, and Mikkel never vanished.", who:["jonas","martha_alt","ulrich","hannah","katharina"]},
+  {ep:"3.1", w:"B", d:"2019-11-04", t:"A dead boy, Mads, drops into the bunker in this world too.", who:["mads"]},
+  {ep:"3.1", w:"B", d:"2019-11-04", t:"An old woman with a scar tells Jonas this world will still fall apart because of him and Martha.", who:["eva","jonas"]},
   {ep:"3.1", w:"A", d:"1888-09-21", t:"An older, scarred Martha finds the Stranger in a building marked \"Tannhaus\".", who:["martha_alt","stranger"]},
 
   // ---- S3E2 ----
-  {ep:"3.2", w:"A", d:"1888-09-22", t:"Bartosz, Magnus and Franziska are stranded in 1888 with the Stranger. The visiting Martha says Jonas is Adam.", who:["bartosz","magnus","franziska","stranger","martha_alt"]},
-  {ep:"3.2", w:"A", d:"1987-09-22", t:"Katharina finds her mother, Helene Albers, working as a nurse, and promises old Ulrich she'll free him.", who:["katharina","helene","ulrich"]},
+  {ep:"3.2", w:"A", d:"1888-09-22", t:"Bartosz, Magnus and Franziska are stuck in 1888 with the Stranger. The visiting Martha says Jonas is Adam.", who:["bartosz","magnus","franziska","stranger","martha_alt"]},
+  {ep:"3.2", w:"A", d:"1987-09-22", t:"Katharina finds her mum, Helene Albers, working as a nurse, and promises Old Ulrich she'll get him out.", who:["katharina","helene","ulrich"]},
   {ep:"3.2", w:"A", d:"1987-09-22", t:"The scarred man kills Claudia's secretary Jasmin.", who:["unknown","jasmin"]},
-  {ep:"3.2", w:"A", d:"2020-09-22", t:"After the apocalypse, Claudia cares for Regina and starts the string wall. Tronte smothers Regina.", who:["claudia","regina","tronte"]},
-  {ep:"3.2", w:"A", d:"2020-09-22", t:"Teen Noah approaches Elisabeth among the survivors.", who:["noah","elisabeth","peter"]},
-  {ep:"3.2", w:"A", d:"2053-09-22", t:"Charlotte lives in 2053 with adult Elisabeth.", who:["charlotte","elisabeth"]},
+  {ep:"3.2", w:"A", d:"2020-09-22", t:"After the apocalypse, Claudia looks after Regina and starts the string wall. Tronte smothers Regina.", who:["claudia","regina","tronte"]},
+  {ep:"3.2", w:"A", d:"2020-09-22", t:"Teen Noah walks up to Elisabeth among the survivors.", who:["noah","elisabeth","peter"]},
+  {ep:"3.2", w:"A", d:"2053-09-22", t:"Charlotte is living in 2053 with grown-up Elisabeth.", who:["charlotte","elisabeth"]},
   {ep:"3.2", w:"B", d:"2019-11-05", t:"Eva tells Jonas the ends are fixed. Her world's apocalypse comes in three days.", who:["eva","jonas"]},
 
   // ---- S3E3 ----
   {ep:"3.3", w:"A", d:"1888", t:"Blind factory owner Gustav Tannhaus sets off to tell the world about the time travellers. The Unknown stops his carriage and kills him.", who:["unknown","gustav"]},
   {ep:"3.3", w:"B", d:"2019-11-05", t:"Old Helge confesses to killing Mads.", who:["helge","ulrich","charlotte"]},
-  {ep:"3.3", w:"B", d:"2019-11-05", t:"Jonas takes Martha through a cave door marked \"Erit Lux\" into the future, where an older Martha greets them.", who:["jonas","martha_alt"]},
-  {ep:"3.3", w:"A", d:"2053-09-23", t:"The scarred Martha reports to Adam: she gave \"it\" to Jonas.", who:["martha_alt","adam"]},
+  {ep:"3.3", w:"B", d:"2019-11-05", t:"Jonas takes Martha through a cave door marked \"Erit Lux\" into the future, where an older Martha is waiting.", who:["jonas","martha_alt"]},
+  {ep:"3.3", w:"A", d:"2053-09-23", t:"The scarred Martha reports back to Adam: she gave \"it\" to Jonas.", who:["martha_alt","adam"]},
 
   // ---- S3E4 ----
-  {ep:"3.4", w:"A", d:"1954-09-24", t:"Hannah and Egon have an affair. She's pregnant.", who:["hannah","egon"]},
+  {ep:"3.4", w:"A", d:"1954-09-24", t:"Hannah and Egon have an affair. She gets pregnant.", who:["hannah","egon"]},
   {ep:"3.4", w:"A", d:"1954-09-24", t:"At a clinic, Hannah (as \"Katharina\") gives her St. Christopher medal to a girl, Helene Albers.", who:["hannah","helene"]},
-  {ep:"3.4", w:"A", d:"1954-09-24", t:"The scarred man gives young Tronte his missing mother Agnes's bracelet, and forces the man at the town hall, at gunpoint, to sign the plant's building permit.", who:["unknown","tronte","agnes"]},
-  {ep:"3.4", w:"A", d:"2053-09-24", t:"Adam tells Martha her unborn son is \"the Origin\". Agnes enters the God particle; Silja hugs her goodbye.", who:["adam","martha_alt","agnes","silja"]},
-  {ep:"3.4", w:"B", d:"2052-11-06", t:"An older Martha admits she lied about saving both worlds, and draws a family line that loops.", who:["martha_alt","noah"]},
+  {ep:"3.4", w:"A", d:"1954-09-24", t:"The scarred man gives young Tronte his missing mum Agnes's bracelet, then makes the guy at the town hall sign the plant's building permit, at gunpoint.", who:["unknown","tronte","agnes"]},
+  {ep:"3.4", w:"A", d:"2053-09-24", t:"Adam tells Martha her unborn son is \"the Origin\". Agnes walks into the God particle; Silja hugs her goodbye.", who:["adam","martha_alt","agnes","silja"]},
+  {ep:"3.4", w:"B", d:"2052-11-06", t:"An older Martha admits she lied about saving both worlds, and draws a family tree that loops back on itself.", who:["martha_alt","noah"]},
   {ep:"3.4", w:"B", d:"2019-11-06", t:"Jonas and the other Martha sleep together.", who:["jonas","martha_alt"]},
 
   // ---- S3E5 ----
-  {ep:"3.5", w:"A", d:"2020-09-25", t:"Claudia meets her other-world self, who urges her to Eva's side.", who:["claudia"]},
-  {ep:"3.5", w:"A", d:"2020-09-25", t:"A man kills Peter; Elisabeth kills him.", who:["peter","elisabeth"]},
-  {ep:"3.5", w:"A", d:"1987-09-25", t:"Tannhaus gives teen Charlotte the watch \"For Charlotte\". She meets Peter, new in town.", who:["tannhaus","charlotte","peter"]},
+  {ep:"3.5", w:"A", d:"2020-09-25", t:"Claudia meets her other-world self, who tries to recruit her to Eva's side.", who:["claudia"]},
+  {ep:"3.5", w:"A", d:"2020-09-25", t:"A man kills Peter. Elisabeth kills him.", who:["peter","elisabeth"]},
+  {ep:"3.5", w:"A", d:"1987-09-25", t:"Tannhaus gives teen Charlotte the watch, \"For Charlotte\". She meets Peter, the new kid in town.", who:["tannhaus","charlotte","peter"]},
   {ep:"3.5", w:"A", d:"1987-09-25", t:"Helene kills Katharina by the lake, not knowing who she is. The medal stays on the shore.", who:["helene","katharina"]},
-  {ep:"3.5", w:"B", d:"2019-11-07", t:"Jonas realizes Eva lied. The Martha who brought him to her world says sorry and shoots him; dying, he gives young Martha the medal.", who:["jonas","martha_alt","eva"]},
+  {ep:"3.5", w:"B", d:"2019-11-07", t:"Jonas works out that Eva lied. The Martha who brought him to her world says sorry and shoots him. Dying, he gives young Martha the medal.", who:["jonas","martha_alt","eva"]},
   {ep:"3.5", w:"A", d:"2053-09-25", t:"Adam stabilizes the God particle as Elisabeth and Charlotte walk toward it.", who:["adam","elisabeth","charlotte"]},
 
   // ---- S3E6 ----
-  {ep:"3.6", w:"A", d:"1986-06-21", t:"The three scarred men flip switches at the plant, in both worlds, triggering the incident.", who:["unknown"]},
+  {ep:"3.6", w:"A", d:"1986-06-21", t:"The three scarred men flip switches at the plant, in both worlds, and set off the incident.", who:["unknown"]},
   {ep:"3.6", w:"A", d:"1888-09-24", t:"The Stranger burns Martha's letter: sacrifices must be made.", who:["stranger"]},
-  {ep:"3.6", w:"B", d:"2019-11-08", t:"Aleksander confesses his name is Boris Niewald. The apocalypse hits; Martha leaves with an older Magnus and Franziska.", who:["aleksander","martha_alt","magnus","franziska","bartosz"]},
+  {ep:"3.6", w:"B", d:"2019-11-08", t:"Aleksander confesses his real name is Boris Niewald. The apocalypse hits. Martha leaves with an older Magnus and Franziska.", who:["aleksander","martha_alt","magnus","franziska","bartosz"]},
   {ep:"3.6", w:"A", d:"2020-09-24", t:"In this branch Jonas survived: Claudia finds him at the ruined plant.", who:["claudia","jonas"]},
   {ep:"3.6", w:"A", d:"2053-09-24", t:"Adam takes Martha's medal and pulls the lever. The God particle swallows her.", who:["adam","martha_alt"]},
 
   // ---- S3E7 ----
-  {ep:"3.7", w:"A", d:"1890", t:"The Stranger is electrocuted climbing a tower that feeds current to the God particle. Silja, from 2053, meets Bartosz.", who:["stranger","silja","bartosz"]},
+  {ep:"3.7", w:"A", d:"1890", t:"The Stranger gets electrocuted climbing a tower that feeds power to the God particle. Silja, from 2053, meets Bartosz.", who:["stranger","silja","bartosz"]},
   {ep:"3.7", w:"A", d:"1910", t:"Silja dies giving birth to Agnes. Her son Hanno grows up to be Noah.", who:["silja","agnes","noah","bartosz"]},
-  {ep:"3.7", w:"A", d:"2020", t:"Jonas tries to hang himself; Noah cuts him down. The gun won't fire.", who:["jonas","noah"]},
-  {ep:"3.7", w:"A", d:"2041", t:"Elisabeth takes newborn Charlotte and leaves her with Tannhaus in the past.", who:["elisabeth","charlotte","tannhaus"]},
-  {ep:"3.7", w:"A", d:"2053-09-26", t:"Adam realizes destroying Martha changed nothing. Old Claudia walks in.", who:["adam","claudia"]},
+  {ep:"3.7", w:"A", d:"2020", t:"Jonas tries to hang himself; Noah cuts him down. The gun won't fire either.", who:["jonas","noah"]},
+  {ep:"3.7", w:"A", d:"2041", t:"Elisabeth takes newborn Charlotte back in time and leaves her with Tannhaus.", who:["elisabeth","charlotte","tannhaus"]},
+  {ep:"3.7", w:"A", d:"2053-09-26", t:"Adam realizes destroying Martha changed absolutely nothing. Then Old Claudia walks in.", who:["adam","claudia"]},
 
   // ---- S3E8 ----
-  {ep:"3.8", w:"A", d:"2053-09-26", t:"Claudia: there is a third world, the origin. Tannhaus split it trying to undo his family's death. Adam's efforts only keep the knot alive.", who:["claudia","adam","tannhaus"]},
-  {ep:"3.8", w:"O", d:"1971", t:"On the bridge, Marek Tannhaus, his wife Sonja and baby Charlotte die in a car crash. Grieving, H.G. Tannhaus builds a time machine to undo it, and splits the world in two.", who:["marek","sonja","charlotte_o","tannhaus"]},
-  {ep:"3.8", w:"O", d:"1971", t:"Jonas and the other Martha stop Marek Tannhaus's car on the night of the crash. They, and everything of the knot, fade away.", who:["jonas","martha_alt","marek","sonja","charlotte_o","tannhaus"]},
+  {ep:"3.8", w:"A", d:"2053-09-26", t:"Claudia: there's a third world, the origin. Tannhaus split it trying to undo his family's death. Everything Adam did only kept the knot alive.", who:["claudia","adam","tannhaus"]},
+  {ep:"3.8", w:"O", d:"1971", t:"On the bridge, Marek Tannhaus, his wife Sonja and baby Charlotte die in a car crash. Heartbroken, H.G. Tannhaus builds a time machine to undo it, and splits the world in two.", who:["marek","sonja","charlotte_o","tannhaus"]},
+  {ep:"3.8", w:"O", d:"1971", t:"Jonas and the other Martha stop Marek Tannhaus's car on the night of the crash. They, and everything from the knot, fade away.", who:["jonas","martha_alt","marek","sonja","charlotte_o","tannhaus"]},
   {ep:"3.8", w:"O", d:null, t:"At a dinner at the Kahnwald house, Hannah says she's pregnant and likes the name Jonas.", who:["hannah","regina","peter","benni","torben"]}
 ];
 
@@ -798,31 +798,31 @@ const GLOSSARY = [
 ];
 
 const RECAPS = {
-  "1.1":"Michael Kahnwald's suicide still hangs over Winden. Erik Obendorf is missing, and on a night trip to the caves young Mikkel Nielsen vanishes too. The next morning a boy's body turns up, with burned eyes and 1980s clothes. It's not Mikkel.",
-  "1.2":"The police search the caves and the plant. A stranger checks into the hotel with a wall of notes about time. Jonas finds his father's cave map. Mikkel steps out of the caves and into 1986.",
-  "1.3":"In 1986, Mikkel meets younger versions of his family. Claudia Tiedemann takes over the plant and learns about the hidden barrels. Through the caves, father and son almost reach each other across 33 years.",
-  "1.4":"Charlotte catches Peter in a lie. A man named Noah gives Elisabeth a pocket watch. Old Helge keeps escaping, insisting he has to stop someone. A hooded man says \"Noah sent me\" to Yasin.",
-  "1.5":"Yasin is gone. In 1986 a priest called Noah visits Mikkel. Ulrich ends things with Hannah. A package from the Stranger reveals what Michael's letter said.",
-  "1.6":"Ulrich digs into the 1986 investigation and his parents' secrets. Jonas follows the red thread to a door marked Sic Mundus Creatus Est and comes out in 1986. Ulrich identifies the dead boy.",
-  "1.7":"Jonas explores 1986, and the Stranger warns him about changing the past. Ulrich realizes the question isn't how the boys were taken, but when, and chases old Helge into the caves.",
-  "1.8":"Ulrich lands in 1953 and meets his family as children, and Helge as a boy. In 1986, the Stranger tells Tannhaus where he really comes from.",
-  "1.9":"In 1953 Ulrich is arrested. In 1986 a stranger with two passports arrives. In 2019 Hannah turns blackmailer, and the Stranger opens a barrel.",
-  "1.10":"Peter's night is explained. The Stranger reveals himself to Jonas. A wormhole tears through 1953, 1986 and 2019. Jonas wakes in a ruined 2052.",
-  "2.1":"Six months later, it's June 2020. Jonas is in a wasted 2052. Sic Mundus works from 1921 under a scarred leader named Adam. The Stranger makes himself known to Hannah. The notebook names June 27 as the end.",
+  "1.1":"Michael Kahnwald's suicide still hangs over Winden. Erik Obendorf is missing, and on a night trip to the caves little Mikkel Nielsen vanishes too. Next morning a dead boy turns up: burned-out eyes, 80s clothes. Not Mikkel.",
+  "1.2":"The police search the caves and the plant. A scarred Stranger checks into the hotel and covers his room in notes about time. Jonas finds his dad's cave map. Mikkel walks out of the caves... into 1986.",
+  "1.3":"In 1986, Mikkel bumps into younger versions of his whole family. 1986 Claudia takes over the plant and learns about the hidden barrels. Father and son almost reach each other through the caves, 33 years apart.",
+  "1.4":"Charlotte catches Peter lying. A man called Noah gives Elisabeth a pocket watch. Old Helge keeps escaping, insisting he has to stop someone. And a hooded man tells Yasin \"Noah sent me\".",
+  "1.5":"Yasin is gone. In 1986 a priest called Noah drops in on Mikkel. Ulrich dumps Hannah. A package from the Stranger finally reveals what Michael's letter said, and it's a big one.",
+  "1.6":"Ulrich digs into the 1986 case and his parents' secrets. Jonas follows the red thread to a door marked Sic Mundus Creatus Est and comes out in 1986. Ulrich works out who the dead boy is.",
+  "1.7":"Jonas explores 1986 and the Stranger warns him not to mess with the past. Ulrich realizes the question isn't how the boys were taken, but when, and chases Old Helge into the caves.",
+  "1.8":"Ulrich lands in 1953 and meets his family as kids, and Helge as a boy. It does not go well. In 1986, the Stranger tells Tannhaus where he's really from.",
+  "1.9":"In 1953 Ulrich gets arrested. In 1986 a stranger with two passports shows up. In 2019 Hannah turns blackmailer and the Stranger cracks open a barrel.",
+  "1.10":"Peter's mystery night is explained. The Stranger reveals himself to Jonas. A wormhole rips through 1953, 1986 and 2019. Jonas wakes up in a wrecked 2052.",
+  "2.1":"Six months on: June 2020. Jonas is stuck in a wasted 2052. Sic Mundus works out of 1921 under a scarred leader called Adam. The Stranger tells Hannah who he is. The notebook names June 27 as the end.",
   "2.2":"In 1987, an old woman tells Claudia who she is, and Egon meets an inmate called the Inspector. Hannah sees where her husband grew up. Jonas steps into the God particle.",
-  "2.3":"In 1954 Helge returns silent, and old Claudia meets Tannhaus. In 1987 Egon learns who the Inspector is. Noah finds the notebook's missing pages and lies to Adam.",
-  "2.4":"Jonas wakes in 1921. Clausen closes in on Aleksander. Katharina learns where Mikkel is. Beneath the church, Adam tells Jonas who he is.",
-  "2.5":"Adam offers Jonas a way to save his father. Old Ulrich escapes in 1987 and finds Mikkel. Charlotte learns who her father is. The teens reach 1987.",
+  "2.3":"In 1954 Helge comes home silent and Old Claudia meets Tannhaus. In 1987 Egon finds out who the Inspector is. Noah finds the notebook's missing pages and lies to Adam about them.",
+  "2.4":"Jonas wakes up in 1921. Clausen closes in on Aleksander. Katharina finds out where Mikkel is. Under the church, Adam tells Jonas who he is.",
+  "2.5":"Adam offers Jonas a way to save his dad. Old Ulrich breaks out in 1987 and finds Mikkel. Charlotte learns who her father is. The teens make it to 1987.",
   "2.6":"June 20, 2019: the day before Michael's suicide. Jonas tries to stop it. Old Claudia tells Jonas the truth about Adam.",
-  "2.7":"In 1954 the old woman's body is identified. In 1987 Egon dies, and Claudia leaves with Jonas. In 2020 Clausen arrests Aleksander, and Martha learns who the Stranger is.",
-  "2.8":"Apocalypse day. Noah confronts Adam about Charlotte. The Stranger hides Martha, but Adam finds her. As the end hits, another Martha appears for Jonas.",
-  "3.1":"Jonas is in a Winden where he was never born, and everything is slightly different. Three scarred men kill Bernd in 1987. An older Martha finds the Stranger in 1888.",
-  "3.2":"The teens are stuck in 1888. Katharina reaches 1987 and finds her mother. After the apocalypse, Claudia cares for Regina. Jonas meets Eva.",
+  "2.7":"In 1954 the old woman's body gets identified. In 1987 Egon dies and Claudia leaves with Jonas. In 2020 Clausen arrests Aleksander, and Martha finds out who the Stranger is.",
+  "2.8":"Apocalypse day. Noah confronts Adam about Charlotte. The Stranger hides Martha, but Adam finds her anyway. As the end hits, another Martha shows up for Jonas.",
+  "3.1":"Jonas is in a Winden where he was never born, and everything is slightly off. Three scarred men kill Bernd in 1987. An older Martha finds the Stranger in 1888.",
+  "3.2":"The teens are stuck in 1888. Katharina reaches 1987 and finds her mum. After the apocalypse, Claudia looks after Regina. Jonas meets Eva.",
   "3.3":"Eva calls Jonas and Martha Adam and Eva. In the other world Helge confesses. The scarred Martha leaves 1888 and reports to Adam.",
-  "3.4":"In 1954, Hannah and Egon. The scarred man meets young Tronte. In 2053, Adam tells Martha her son is the Origin, and Agnes walks into the God particle.",
-  "3.5":"Claudia meets her other self. Katharina's escape plan ends at the lake. In the other world, Jonas sees Eva's lie too late.",
-  "3.6":"The other world's apocalypse arrives. In another branch Jonas lived. The June 1986 incident is triggered. Adam makes his move against the Origin.",
-  "3.7":"The loop, shown from the inside: how the Stranger becomes Adam, where Noah and Agnes come from, how Charlotte got to Tannhaus. Adam's plan fails.",
+  "3.4":"In 1954: Hannah and Egon. The scarred man meets young Tronte. In 2053, Adam tells Martha her son is the Origin, and Agnes walks into the God particle.",
+  "3.5":"Claudia meets her other self. Katharina's escape plan ends at the lake. In the other world, Jonas spots Eva's lie, too late.",
+  "3.6":"The other world's apocalypse arrives. In another branch, Jonas lived. The June 1986 incident gets triggered. Adam makes his move against the Origin.",
+  "3.7":"The loop, from the inside: how the Stranger becomes Adam, where Noah and Agnes come from, how Charlotte ended up with Tannhaus. Adam's plan fails.",
   "3.8":"Claudia shows Adam the way out: a third, origin world. Jonas and Martha go back to stop the crash that started it all."
 };
 
@@ -861,137 +861,137 @@ module.exports = {EPISODES, FAMILIES, CHARACTERS, LINKS, EVENTS, JOURNEYS, MYSTE
 // Story narration, one chapter per episode, in airing order. Each paragraph is only what that episode shows.
 const STORY = {
 "1.1":[
- "On June 21, 2019, Michael Kahnwald hangs himself in his attic. He leaves behind a sealed letter: not to be opened before November 4, 10:13 p.m.",
- "Months later, his son Jonas goes back to school and finds that Martha Nielsen, the girl he likes, is now with his best friend Bartosz. Winden is on edge: teenager Erik Obendorf has been missing for two weeks. Officer Ulrich Nielsen, whose little brother Mads vanished in 1986, insists the cases aren't linked, but his mother Jana is sure it's happening again. Ulrich is secretly sleeping with Jonas's mother, Hannah. In a care home, old Helge Doppler keeps warning that it will happen again.",
- "That night the teens head to the caves to find Erik's drug stash, dragging along Martha's little brother Mikkel. Something roars inside the cave, their torches flicker, everyone runs, and Mikkel is gone. At 10:13 p.m. Ines Kahnwald finally opens Michael's letter, and weeps.",
- "The next morning a boy's body turns up in the forest. It isn't Mikkel. His eyes are burned, his ears ruptured, and he's dressed in 1980s clothes with a Walkman. Somewhere else, a hooded figure straps Erik into a strange chair."
+ "June 21, 2019: Michael Kahnwald hangs himself in his attic. He leaves a sealed letter with strict instructions: do NOT open before November 4, 10:13 p.m.",
+ "Skip to November. Jonas finally goes back to school and, surprise, Martha (the girl he likes) is now dating his best friend Bartosz. Great. Meanwhile Winden is jumpy: teenager Erik Obendorf has been missing for two weeks. Ulrich, a cop whose little brother Mads vanished back in 1986, swears the two cases aren't connected. His mum Jana isn't buying it: she's sure it's all repeating itself. Oh, and Ulrich is secretly sleeping with Jonas's mum, Hannah. Over at the care home, Old Helge keeps muttering that it's going to happen again.",
+ "That night the teens go to the caves to dig up Erik's drug stash, dragging Martha's little brother Mikkel along. Something roars inside the cave, the torches go haywire, everyone bolts... and Mikkel is gone. At exactly 10:13 p.m., Ines (Michael's mum) opens the letter and cries.",
+ "Next morning a dead boy turns up in the forest. Not Mikkel. His eyes are burned out, his ears are wrecked, and he's dressed like it's the 80s, Walkman and all. Somewhere else, a hooded figure straps Erik into a very creepy chair."
 ],
 "1.2":[
- "The dead boy's eyes were burned and his ears destroyed by pressure, and nobody knows who he is. Searching the caves, Ulrich finds a steel door with a radiation sign, but plant director Aleksander Tiedemann blocks a warrant. That night Aleksander tells Jürgen Obendorf to \"get rid of them\".",
- "A stranger with a scar and a briefcase checks into Regina Tiedemann's hotel and covers the walls of room 8 with notes about time and black holes. Behind a loose board in his father's attic ceiling Jonas finds a cave map, and later a note asking \"Where is the crossing?\" Ulrich's father Tronte gives two different stories about where he was the night Mikkel disappeared. Lights flicker all over Winden and dead birds pile up. The stranger crosses out \"where\" in a newspaper headline and writes \"when\".",
- "Mikkel climbs out of the cave and runs home. A teenage boy he doesn't know answers the door and turns him away. Then Mikkel sees a newspaper: it is November 5, 1986."
+ "Nobody knows who the dead boy is. His eyes are burned and his ears were blown out by pressure, which is not a normal way to die. Ulrich searches the caves and finds a steel door with a radiation sign on it, but plant boss Aleksander Tiedemann blocks the warrant. That night Aleksander tells Jürgen Obendorf to \"get rid of them\". Get rid of what? Good question.",
+ "A scarred stranger with a briefcase checks into Regina Tiedemann's hotel and turns room 8 into a conspiracy wall: notes about time, black holes, the works. Jonas finds his dad's cave map hidden behind a loose board in the attic ceiling, and later a note asking \"Where is the crossing?\" Ulrich's dad Tronte gives two different stories about where he was the night Mikkel vanished, which is never a good look. Lights flicker all over town and dead birds keep piling up. The Stranger crosses out \"where\" in a newspaper headline and writes \"when\". Subtle.",
+ "Meanwhile Mikkel crawls out of the cave and runs home. A teenage boy he's never seen opens the door and tells him to get lost. Then Mikkel spots a newspaper. It's November 5, 1986."
 ],
 "1.3":[
- "The episode runs in two years at once. In 1986 Mikkel wanders into his grandparents' home, where a younger Jana is grieving her own missing son, Mads. At school he spots the teenage girls who will be his mother Katharina and Hannah, and they laugh him off. Inspector Egon Tiedemann sees the scratches on him and blames teen tearaway Ulrich. Nurse Ines Kahnwald takes the boy in, and he tells her he's from the future.",
- "Egon's daughter Claudia is about to run the power plant. The retiring director, Bernd Doppler, shows her yellow barrels hidden in the caves after a summer incident. Tronte, a journalist, is her lover. Dead birds fall and 33 sheep die on a farm.",
- "In 2019 Ulrich hacks at the cave's steel door while Mikkel, in 1986, tries to get back through the caves. Father and son hear each other's voices, but neither can reach the other. In 1986 an old clockmaker, H.G. Tannhaus, finishes a brass device identical to the stranger's."
+ "This episode lives in two years at once. In 1986, Mikkel wanders into his grandparents' house, where a younger Jana is grieving her own missing son, Mads. At school he spots the teen girls who will grow up to be his mum Katharina and Hannah, and they laugh him off. Police inspector Egon Tiedemann sees the scratches on him and blames the local troublemaker, teen Ulrich. Nurse Ines Kahnwald takes the boy in, and he tells her, very calmly, that he's from the future.",
+ "Egon's daughter Claudia is about to take over the power plant. The retiring boss, Bernd Doppler, shows her some yellow barrels hidden in the caves after a little \"incident\" that summer. Claudia is also having an affair with Tronte, a journalist. Birds drop dead from the sky and 33 sheep die on a farm overnight. Totally normal town.",
+ "In 2019, Ulrich hacks at the cave's steel door while 1986 Mikkel tries to find his way back. Father and son can hear each other through the rock, but neither can reach the other. Brutal. And in 1986 an old clockmaker, H.G. Tannhaus, finishes a brass gadget that looks exactly like the Stranger's."
 ],
 "1.4":[
- "Charlotte pulls a wildlife-camera card from the forest. It shows her husband Peter's car near the caves on the night Mikkel vanished, and Peter lied about where he was. Old Helge keeps escaping his care home, muttering that he has to stop \"him\". Jonas slips past the police barrier into the caves while the stranger watches.",
- "Magnus discovers Franziska's hidden cash and accuses her of dealing; they end up sleeping together. Her deaf little sister Elisabeth walks home alone in the rain and comes back late with a gold pocket watch from a man who called himself Noah. Charlotte reads the engraving: \"For Charlotte.\"",
- "The next morning a hooded man stops Yasin on his way to school. \"Noah sent me.\""
+ "Charlotte pulls the memory card from a wildlife camera in the forest. It shows her husband Peter's car near the caves on the night Mikkel vanished, and Peter lied about where he was. Old Helge keeps escaping the care home, muttering that he has to stop \"him\". Jonas sneaks past the police tape into the caves while the Stranger watches.",
+ "Magnus finds Franziska's hidden cash and accuses her of dealing. They end up sleeping together instead, as you do. Her deaf little sister Elisabeth walks home alone in the rain and comes back late with a gold pocket watch from a man who said his name was Noah. Charlotte reads the engraving: \"For Charlotte.\" Creepy.",
+ "Next morning a hooded man stops Yasin on his way to school. \"Noah sent me.\""
 ],
 "1.5":[
- "Yasin is now missing too. Elisabeth describes Noah: tall, a hat, blue eyes. Charlotte confronts Peter with the camera photo and he calls her insane.",
- "In 1986 Ines brings Mikkel presents and a priest named Noah comes to debate God and the Big Bang with him. Ines admits she once had a son who died at birth. Teenage Hannah, in love with Ulrich, watches him with Katharina and is crushed. She tells the police Ulrich raped Katharina, and Egon arrests him.",
- "In 2019 Ulrich ends his affair with Hannah. Bartosz gets into Noah's car. Jonas admits to Martha that he wasn't in France this summer but in a clinic, and they kiss. The stranger tells Jonas at his father's grave that life is a labyrinth, then has Regina pass him a package. Inside are a lamp, a Geiger counter and his father's letter. It says Michael was Mikkel: the boy who fell from 2019 into 1986 and grew up to be Jonas's father. In 1986 the stranger knocks on Tannhaus's door."
+ "Now Yasin is missing too. Elisabeth describes Noah: tall, hat, blue eyes. Charlotte shows Peter the camera photo and he calls her crazy.",
+ "In 1986, Ines brings Mikkel presents, and a priest named Noah drops by to debate God and the Big Bang with a nine-year-old. Ines admits she once had a son who died at birth. Teen Hannah, who is obsessed with Ulrich, watches him with Katharina and is crushed. So she tells the police Ulrich raped Katharina, and Egon arrests him. Yikes.",
+ "In 2019, Ulrich ends his affair with Hannah. Bartosz gets into Noah's car. Jonas admits to Martha he wasn't in France this summer but in a clinic, and they kiss. At his dad's grave the Stranger tells Jonas life is a labyrinth, then has Regina pass him a package: a lamp, a Geiger counter and Michael's letter. And the letter is a bomb. Michael WAS Mikkel. The boy who fell from 2019 into 1986 grew up to be Jonas's dad. Meanwhile, in 1986, the Stranger knocks on Tannhaus's door."
 ],
 "1.6":[
- "Ulrich digs out the 1986 file on Mads and catches his parents in a lie: on the night Mads vanished, Tronte was with Claudia Tiedemann. The last person to see Mads alive was Regina, which may be why her father Egon never pushed the case. Regina gets a bad mammogram result. Katharina, falling apart, slaps Martha, calls Winden sick on a radio show, and attacks Regina, who tells the children to ask their mother what she did in 1986.",
- "In a flashback, teen Ulrich and Katharina tie Regina to a tree by the caves and leave her, and she screams at something in the dark. Martha plays Ariadne in the school play. Hannah tells Jonas how she met Michael.",
- "Jonas follows a red thread deep into the caves to a door engraved \"Sic Mundus Creatus Est\". He goes through and comes out in 1986, where teenage Hannah and her father give him a lift. In 2019 Ulrich sees the dead boy's chin scar and knows him: it's his brother, Mads."
+ "Ulrich digs out the 1986 file on Mads and catches his parents lying. On the night Mads vanished, Tronte was with Claudia Tiedemann. The last person to see Mads alive was Regina, which might be why her dad Egon never pushed the case very hard. Regina gets bad news from a mammogram. Katharina is falling apart: she slaps Martha, calls Winden sick on a radio show, and goes after Regina, who tells the kids to ask their mother what she did in 1986.",
+ "Flashback: teen Ulrich and Katharina tie Regina to a tree by the caves and leave her there, and she screams at something in the dark. Martha plays Ariadne in the school play. Hannah tells Jonas how she met Michael.",
+ "Jonas follows a red thread deep into the caves to a door carved with \"Sic Mundus Creatus Est\". He goes through and comes out in 1986, where teen Hannah and her dad give him a lift. Back in 2019, Ulrich spots a scar on the dead boy's chin and knows him. It's his little brother, Mads. Not a day older than when he vanished 33 years ago."
 ],
 "1.7":[
- "In 1986 Jonas meets teenage Regina, then finds Mikkel in hospital. The stranger stops him: Mikkel is his father, and taking him home would erase Jonas. Jonas hugs a puzzled teenage Hannah.",
- "In 2019 a medical examiner tells Ulrich a body can't be frozen for 33 years. Charlotte raids the plant and finds the caves run under the Doppler family's cabin. Ulrich confronts old Helge and is suspended.",
- "Then the picture snaps into place. The hooded kidnapper is Helge himself, the middle-aged Helge of 1986, working with Noah and taking boys through the bunker. He drags Mads's body into the forest. Ulrich realizes the question isn't how the boys were taken but when, and he chases old Helge into the caves. In the bunker, Noah chalks two dates: 5.11.1953 and 9.11.1953."
+ "In 1986, Jonas meets teen Regina, then finds Mikkel in the hospital. The Stranger stops him: Mikkel is your dad, take him home and you erase yourself. Jonas hugs a very confused teen Hannah.",
+ "In 2019, the medical examiner tells Ulrich you can't freeze a body for 33 years. Charlotte raids the plant and finds out the caves run under the forest road, right near the Doppler family's cabin. Ulrich goes after Old Helge and gets suspended for it.",
+ "Then it all clicks. The hooded kidnapper is Helge himself: 1986 Helge, working with Noah and taking boys through the bunker. He's the one who drags Mads's body into the forest. Ulrich realizes the question isn't how the boys were taken, but when, and he chases Old Helge into the caves. In the bunker, Noah chalks two dates on the wall: 5.11.1953 and 9.11.1953."
 ],
 "1.8":[
- "1953: two boys' bodies are found at the construction site of the future power plant, with burned eyes, coins dated 1986 on red cords and clothes made in China. Young officer Egon Tiedemann works under police chief Daniel Kahnwald. Young Helge Doppler lives with his strict mother Greta and his father Bernd, who is promoting the new plant.",
- "Ulrich arrives in 1953. He rescues Helge from bullies, meets Agnes Nielsen and her boy Tronte (his father and grandmother, just moved to town) and recognizes a young Jana. The Tiedemanns' dog Gretchen runs off into the caves. Then Ulrich finds Helge with a box of dead birds, tells him he will become a killer, and beats him with a rock. He leaves the boy in the bunker.",
- "In 1986 the stranger keeps visiting Tannhaus to talk about wormholes, the triquetra and the 33-year cycle. Finally he admits he came through Winden's wormhole from the future and wants to destroy it. He shows Tannhaus a broken device bearing Tannhaus's own initials. Tannhaus throws him out, then starts building. In 1953 a young Tannhaus finds Ulrich's forgotten jacket with a smartphone in it."
+ "1953. Two dead boys are found at the building site of the future power plant: burned eyes, coins from 1986 on red cords, and clothes made in China. Young officer Egon Tiedemann works under police chief Daniel Kahnwald. Young Helge Doppler lives with his strict mum Greta and his dad Bernd, who is busy selling the town on the new plant.",
+ "Ulrich lands in 1953. He saves Helge from some bullies, meets Agnes Nielsen and her little boy Tronte (his own grandmother and dad, freshly moved to town) and spots a young Jana. The Tiedemanns' dog Gretchen runs off into the caves. Then Ulrich finds Helge with a box of dead birds, tells him he's going to grow up a killer, and beats him with a rock. He leaves him in the bunker. Dark, Ulrich. Very dark.",
+ "In 1986, the Stranger keeps visiting Tannhaus to talk wormholes, the triquetra and the 33-year cycle. Finally he admits he came through Winden's wormhole from the future and wants to destroy it. He shows Tannhaus a broken gadget with Tannhaus's own initials on it. Tannhaus throws him out... then starts building. In 1953, young Tannhaus finds Ulrich's forgotten jacket with a smartphone in it."
 ],
 "1.9":[
- "In 1953 Helge is missing. Egon arrests Ulrich at the caves, and Greta confesses to Pastor Noah that she never wanted her son. Young Claudia flirts with Tronte while Agnes befriends Egon's wife Doris.",
- "In 1986 Katharina attacks Regina. A wounded stranger stops it, and Regina takes him home. He buries a bag with a gun and passports for \"Boris Niewald\" and \"Aleksander Köhler\", and Hannah sees him. Claudia hires the newcomer to seal the cave door. Bernd admits the summer incident leaked radiation.",
- "In 2019 Hannah digs up that bag and blackmails Aleksander into destroying Ulrich. Jonas breaks things off with Martha. Bartosz accepts Noah's offer. Regina finds the stranger's room, papered with notes on time travel. The stranger cracks open a yellow barrel. In 1953 an elderly woman asks young Tannhaus to build a time machine."
+ "In 1953, Helge is missing. Egon arrests Ulrich at the caves, and Greta confesses to Pastor Noah that she never wanted her son. Young Claudia flirts with Tronte, and Agnes makes friends with Egon's wife Doris.",
+ "In 1986, Katharina attacks Regina. A wounded stranger breaks it up, and Regina takes him home. He buries a bag with a gun and two passports, one for \"Boris Niewald\" and one for \"Aleksander Köhler\", and Hannah sees him do it. Claudia hires the new guy to seal the cave door. Bernd admits the summer incident leaked radiation.",
+ "In 2019, Hannah digs up that bag and blackmails Aleksander into destroying Ulrich. Jonas breaks things off with Martha. Bartosz says yes to Noah. Regina finds the Stranger's room with its wall of time-travel notes. The Stranger cracks open a yellow barrel. And in 1953 an elderly woman asks young Tannhaus to build her a time machine."
 ],
 "1.10":[
- "Peter's night is finally explained. He was in the bunker when a flash lit the wall and a boy's body fell through: Mads, with his 1986 school ID. Tronte came, and an old woman named Claudia told them to put the body where it must be found.",
- "Jonas burns his father's letter and confronts Ines, who knew about the boy from the future all along. Bartosz, furious about the kiss, tells Jonas never to come back. In 1953 Egon interrogates Ulrich, and in 2019 Charlotte finds a 1953 newspaper with Ulrich's face on it. Old Helge travels back to stop his younger self; their cars collide in 1986 and old Helge dies. Noah tells Bartosz that Claudia is their enemy in a war between light and shadow.",
- "In 1986 Jonas goes to bring Mikkel home, but Noah is waiting, and Helge straps Jonas into the chair. The stranger, meanwhile, loads Cesium-137 into his device at Tannhaus's shop, meaning to destroy the wormhole, and reveals that he is Jonas, older. Ines adopts Mikkel and names him Michael Kahnwald.",
- "A huge wormhole tears open over the forest. Young Helge in 1953 and Jonas in 1986 reach for each other and swap places. Jonas wakes in a bunker full of weapons and string, steps out into a ruined, radioactive Winden, and a masked soldier knocks him out: \"Welcome to the future.\""
+ "Peter's big secret, finally: he was in the bunker when a flash lit up the wall and a boy's body dropped out of nowhere. Mads, with his 1986 school ID. Tronte showed up, and an old woman named Claudia told them to put the body where it must be found.",
+ "Jonas burns his dad's letter and confronts Ines, who knew about the boy from the future all along. Bartosz, furious about the kiss, tells Jonas never to come back. In 1953, Egon interrogates Ulrich, and in 2019 Charlotte finds a 1953 newspaper with Ulrich's face on it. Old Helge travels back to stop his younger self; their cars smash into each other in 1986 and Old Helge dies. Noah tells Bartosz that Claudia is their enemy in a war of light against shadow.",
+ "In 1986, Jonas goes to bring Mikkel home, but Noah is waiting, and Helge straps Jonas into the chair. The Stranger, meanwhile, loads Cesium-137 into his gadget at Tannhaus's shop to blow up the wormhole... and reveals he's Jonas. Older Jonas. Ines adopts Mikkel and names him Michael Kahnwald.",
+ "A huge wormhole tears open over the forest. Young Helge in 1953 and Jonas in 1986 reach for each other and swap places. Jonas wakes up in a bunker full of guns and string, walks out into a ruined, radioactive Winden, and a masked soldier knocks him out: \"Welcome to the future.\""
 ],
 "2.1":[
- "1921: in the caves, a young Noah works with an older man who has lost faith in their leader, Adam. Noah kills him with a pickaxe.",
- "June 2020, six months after the disappearances. Federal investigator Clausen arrives in Winden. Regina has cancer and refuses hospital. Bartosz and Martha drift apart. On the anniversary of Michael's death Hannah is about to shoot herself when the stranger walks in, shows her a scar and tells her who he is: her son, grown up, here to end everything.",
- "In 2052 Jonas explores the wasteland, hears Claudia's tapes about a \"God particle\" in the bunker, and finds the survivors ruled by a deaf commander, Elisabeth Doppler, who hangs trespassers. In 2020 Elisabeth spots Noah in an old photo, and Charlotte sees it's dated 1921.",
- "A scarred man called Adam tells Noah the apocalypse must come, like burning a forest so new trees can grow. The notebook names the day: June 27, 2020. Following his Geiger counter into the dead plant, Jonas finds a floating black sphere."
+ "1921. In the caves, a young Noah is digging with an older man who has lost faith in their leader, Adam. Noah kills him with a pickaxe. So that's how this season starts.",
+ "June 2020, six months after the kids vanished. Federal investigator Clausen rolls into Winden. Regina has cancer and refuses to go to hospital. Bartosz and Martha drift apart. On the anniversary of Michael's death, Hannah is about to shoot herself when the Stranger walks in, shows her a scar and tells her who he is: her son, all grown up, here to end everything.",
+ "In 2052, Young Jonas explores the wasteland, hears Claudia's tapes about a \"God particle\" in the bunker, and finds the survivors run by a deaf commander, Elisabeth Doppler, who hangs trespassers. In 2020, Elisabeth spots Noah in an old photo, and Charlotte sees it's dated 1921. He hasn't aged a day.",
+ "A scarred man called Adam tells Noah the apocalypse has to happen, like burning a forest so new trees can grow. The notebook names the day: June 27, 2020. Following his Geiger counter into the dead plant, Jonas finds a floating black ball of... something."
 ],
 "2.2":[
- "In 2053 Jonas keeps the black sphere stable with a generator until the diesel runs out. In 1987 Mikkel lives as Ines's son, is shoved around by teenage Katharina, and is warned off the caves by Noah. Egon, now with cancer, visits Helge, who rambles about \"the man with the stone\" and a \"White Devil\".",
- "An old woman reclaims Claudia's dog at the plant and tells Claudia she is her older self. She shows her a time machine and warns her about Adam. Egon learns that the man who attacked Helge in 1953 is still locked in an asylum, an old inmate called \"the Inspector\" who taunts him.",
- "In 2020 the stranger shows Hannah his machine and takes her to 1987, where she watches a boy eat dinner with Ines and understands what her husband was. In 2053 Jonas is caught stealing diesel and held prisoner, until a girl named Silja secretly frees him. He refuels the sphere and steps inside. In 1987 Claudia digs up a time machine her older self buried in her garden in 1954."
+ "In 2053, Jonas keeps the black ball stable with a generator until the diesel runs out. In 1987, Mikkel lives as Ines's son, gets shoved around by teen Katharina, and gets warned off the caves by Noah. Egon, now sick with cancer, visits Helge, who rambles about \"the man with the stone\" and a \"White Devil\".",
+ "An old woman shows up at the plant to collect Claudia's dog and tells 1987 Claudia that she is her, older. She shows her a time machine and warns her about Adam. Egon learns the man who attacked Helge in 1953 is still locked up in an asylum: an old inmate everyone calls \"the Inspector\", who loves winding him up.",
+ "In 2020, the Stranger shows Hannah his machine and takes her to 1987, where she watches a boy eat dinner with Ines and finally gets what her husband was. In 2053, Jonas is caught stealing diesel and locked up, until a girl named Silja quietly sets him free. He refuels the black ball and steps inside. In 1987, Claudia digs up a time machine her older self buried in her garden back in 1954."
 ],
 "2.3":[
- "In 1987 Noah sends young Helge back through the chair. In 1954 Helge walks home after seven months missing and won't speak. Agnes and Doris share an intimate moment; young Claudia confides in Tronte.",
- "In 1987 Claudia visits Helge, who warns her never to trust Noah, then meets Tannhaus, who says he's been waiting for her: his book existed before he wrote it. Egon confronts the Inspector, who calmly says he is Ulrich Nielsen. Egon reads an old interview in which the boy found in 1986 named Ulrich Nielsen as his father.",
- "In 1954 the old woman gives Agnes a newspaper clipping and Tannhaus his book, and tells Egon she's sorry. Agnes hands the clipping to Noah, who finds the old woman at the Doppler cabin and shoots her. On her are the notebook's missing pages. He reads them, says \"Charlotte\", and is shaken. In 1987 Claudia uses the machine to visit 2020 and sees Regina losing her hair. In 1921 Noah tells Adam he found nothing."
+ "In 1987, Noah sends young Helge back through the chair. In 1954, Helge walks home after seven months missing and won't say a word. Agnes and Doris share an intimate moment, and young Claudia confides in Tronte.",
+ "In 1987, Claudia visits Helge, who warns her never to trust Noah, then meets Tannhaus, who says he's been waiting for her: his book existed before he wrote it. Egon confronts the Inspector, who very calmly says he is Ulrich Nielsen. Egon reads an old interview where the boy found in 1986 named Ulrich Nielsen as his dad. Egon's head: exploding.",
+ "In 1954, the old woman gives Agnes a newspaper clipping and Tannhaus his own book, and tells Egon she's sorry. Agnes hands the clipping to Noah, who tracks the old woman (Old Claudia) to the Doppler cabin and shoots her. On her body are the notebook's missing pages. He reads them, says \"Charlotte\", and looks shaken. In 1987, Claudia uses the machine to visit 2020 and sees Regina losing her hair. In 1921, Noah tells Adam he found nothing. Liar."
 ],
 "2.4":[
- "Jonas lands in 1921, wounded, and is taken in by a young Noah and his sister Agnes. He finds the Sic Mundus door in the caves, sealed.",
- "In 2020 Clausen questions Aleksander about the name Köhler. Claudia, visiting from 1987, learns her father Egon died on June 26, 1987. The stranger confirms to Charlotte that the man in the 1921 photo is Noah. Peter admits he and Tronte have been following Claudia's plan. Katharina refuses to believe Mikkel is alive in the past until she finds him in a 1987 class photo. The teens catch Bartosz carrying a time machine into the caves and take it.",
- "Noah leads Jonas beneath the church to meet Adam, a man covered in scars. Adam opens his collar to show the same scar Jonas has: \"I am you.\""
+ "Jonas lands in 1921, hurt, and collapses in a field. Two men carry him into town, where Erna gives him food and a room, and next day he meets young Noah. He finds the Sic Mundus door in the caves, sealed shut.",
+ "In 2020, Clausen grills Aleksander about the name Köhler. 1987 Claudia, visiting the future, learns her dad Egon died on June 26, 1987. The Stranger confirms to Charlotte that the man in the 1921 photo really is Noah. Peter admits he and Tronte have been following Claudia's plan. Katharina refuses to believe Mikkel is alive in the past until she finds him in a 1987 class photo. The teens catch Bartosz carrying a time machine into the caves and take it off him.",
+ "Noah leads Jonas down beneath the church to meet Adam, a man covered in scars. Adam opens his collar and shows Jonas the same scar Jonas has. \"I am you.\" Old Jonas. Sure. Why not."
 ],
 "2.5":[
- "Adam explains that Sic Mundus is at war with time itself. He offers Jonas the sphere: go back to June 20, 2019 and stop Michael's suicide.",
- "In 1987 old Ulrich escapes the asylum and finds Mikkel, who calls him Papa. Ines drugs Ulrich and he's caught again. Claudia learns from Bernd that the 1986 incident matches the Higgs mechanism.",
- "In 2020 the stranger slips Martha's lost medal onto her bed and confronts Hannah about Ulrich. Katharina rounds on Hannah too. Charlotte tells the stranger that Tannhaus wasn't her real grandfather. Then Noah finds her and says he is her father, and that he must stop Adam to save everyone. The teens use the machine and arrive in 1987. In 1921 Jonas, in a gas mask, steps into the sphere."
+ "Adam explains that Sic Mundus is at war with time itself. He offers Jonas a ride in the black ball: go back to June 20, 2019 and stop your dad's suicide.",
+ "In 1987, Old Ulrich breaks out of the asylum and finds Mikkel, who calls him Papa. Ines drugs Ulrich and he gets caught again. Claudia learns from Bernd that the 1986 incident matches the Higgs mechanism. (Translation: the plant made something it really shouldn't have.)",
+ "In 2020, the Stranger slips Martha's lost medal onto her bed and confronts Hannah about Ulrich. Katharina goes after Hannah too. Charlotte tells the Stranger that Tannhaus wasn't her real grandad. Then Noah finds her and says he's her father, and that he has to stop Adam to save everyone. The teens use the machine and pop out in 1987. In 1921, Jonas puts on a gas mask and steps into the black ball."
 ],
 "2.6":[
- "June 20, 2019, the day before Michael's death. A younger, unscarred Jonas has breakfast with both his parents. The Nielsens hold an anniversary party. At the lake the teens swim, Jonas finds a St. Christopher medal in the sand, and the Jonas who came from 1921 kisses Martha, tells her they're a perfect match, and leaves.",
- "The Jonas from 1921 tells Michael he knows he is Mikkel, and begs him not to do it. Michael says that on November 4, 2019, an older Jonas led him through the caves and told him to wait. Then old Claudia appears: Adam lied, she says; she has seen a world without Jonas, and he has to fight Adam.",
- "Young Jonas returns the medal to Martha and they sleep together. On a swing in the rain, Ulrich and Hannah kiss for the first time. Michael sits down and writes his letter. In 1921 Adam holds the medal, with an older Magnus at his side."
+ "June 20, 2019, the day before Michael dies. A younger, scar-free Jonas has breakfast with both his parents. The Nielsens throw an anniversary party. At the lake the teens swim, Jonas finds a St. Christopher medal in the sand, and the Jonas who came from 1921 kisses Martha, tells her they're a perfect match, and leaves.",
+ "The Jonas from 1921 tells Michael he knows he's Mikkel, and begs him not to do it. Michael says that on November 4, 2019, an older Jonas led him through the caves and told him to wait. Then Old Claudia appears: Adam lied, she says; she's seen a world without Jonas in it, and he has to fight Adam.",
+ "Young Jonas gives Martha the medal and they sleep together. On a swing in the rain, Ulrich and Hannah kiss for the first time. And Michael sits down and writes his letter. So Jonas's visit is what made it happen. Of course it is. In 1921, Adam holds the medal, with an older Magnus at his side."
 ],
 "2.7":[
- "In 1954 Egon examines a dead old woman and recognizes her. Helge calls her the White Devil and says she \"hasn't even started yet\". Hannah turns up claiming to be Katharina Nielsen, visits Ulrich in the asylum, and decides to stay in 1954.",
- "In 1987 Egon works out that time travel is real and reaches for the phone. Claudia stops him; they struggle, he hits his head, and with his last breath he calls her the White Devil. Jonas, a year older, arrives with a key from her older self, and they leave \"for the future\".",
- "In 2020 Clausen arrests Aleksander: the real Aleksander Köhler was Clausen's brother. Martha finds her medal, breaks up with Bartosz, and meets the adult Jonas, who calls her déjà vu \"a glitch in the matrix\". She knows him. Katharina bursts in: Jonas is her nephew. Katharina takes the time machine."
+ "In 1954, Egon examines a dead old woman and recognizes her. Helge calls her the White Devil and says she \"hasn't even started yet\". Hannah shows up calling herself Katharina Nielsen, visits Ulrich in the asylum, and decides to stay in 1954.",
+ "In 1987, Egon figures out that time travel is real and reaches for the phone. Claudia stops him; they struggle, he hits his head, and with his last breath he calls her the White Devil. Jonas, a year older now, turns up with a key from her older self, and they leave \"for the future\".",
+ "In 2020, Clausen arrests Aleksander: the real Aleksander Köhler was Clausen's brother. Martha finds her medal, dumps Bartosz, and meets adult Jonas (the Stranger), who calls her déjà vu \"a glitch in the matrix\". She knows him. Katharina bursts in: Jonas is her nephew. Then Katharina takes the time machine."
 ],
 "2.8":[
- "June 27, 2020, the day of the apocalypse. Clausen searches the plant. Elisabeth finds polaroids of herself, Noah and a baby named Charlotte. In 1921 Noah throws the missing pages at Adam and pulls a gun, but it jams. Adam tells him Charlotte is Elisabeth's daughter and her mother too. Agnes shoots Noah.",
- "The stranger locks Martha in the bunker, saying her death is his fault. In the caves, young Jonas and Claudia set off the device to reopen the passage. Claudia finds Regina, apologizes, and takes her away. Katharina finds a photo album of Michael and Ines and follows the light into the caves. Martha slips out of the bunker.",
- "Young Jonas comes home and finds Martha. Adam steps in and shoots her. As Jonas holds her, another Martha appears with a strange device: \"The question isn't when, but what world.\" The shock wave hits Winden. In the forest, Elisabeth in 2053 and Charlotte in 2020 stare at each other through a portal."
+ "June 27, 2020: apocalypse day. Clausen searches the plant. Elisabeth finds polaroids of herself, Noah and a baby named Charlotte. In 1921, Noah throws the missing pages at Adam and pulls a gun, but it jams. Adam tells him Charlotte is Elisabeth's daughter AND her mother. Then Agnes shoots Noah.",
+ "The Stranger locks Martha in the bunker, saying her death is his fault. In the caves, the year-older Jonas and 1987 Claudia set off the device to reopen the passage. Claudia finds Regina, says sorry, and takes her away. Katharina finds a photo album of Michael and Ines and follows the glowing lights into the caves. Martha slips out of the bunker.",
+ "Young Jonas gets home and finds Martha. Adam walks in and shoots her. While Jonas holds her, another Martha appears, new hairstyle, golden gadget: \"The question isn't when, but what world.\" The shock wave tears through Winden. In the forest, Old Elisabeth in 2053 and Charlotte in 2020 stare at each other through a portal."
 ],
 "3.1":[
- "1987: three men with the same scar, at three ages, strangle Bernd Doppler for the plant's master key. On apocalypse day the other Martha takes Jonas away.",
- "Jonas wakes in a Winden almost like his own. It is November 4, 2019 and nothing is quite right. Martha is dating Kilian, Erik's brother. Ulrich is married to Hannah, who is pregnant. Franziska is deaf, Peter is a priest, and there's no Michael Kahnwald in the graveyard. When Jonas calls Hannah \"Mom\", she has no idea who he is.",
- "The same night plays out again: the cave, the flickering lights, and Mads's body falling into the bunker. An old woman with a scar under her eye tells Jonas that Mikkel never went back, so Jonas was never born, and that this world will still fall apart because of him and Martha. In 1888 an older, scarred Martha walks into a workshop marked \"Tannhaus\" and finds the stranger."
+ "1987: three men with the same scar, at three different ages, strangle Bernd Doppler for the plant's master key. And on apocalypse day, the other Martha takes Jonas away.",
+ "Jonas wakes up in a Winden that's almost his own. It's November 4, 2019 and everything is slightly off. Martha is dating Kilian, Erik's brother. Ulrich is married to Hannah, who is pregnant. Franziska is deaf, Peter is a priest, and there's no Michael Kahnwald in the graveyard. When Jonas calls Hannah \"Mum\", she has no idea who he is.",
+ "The same night plays out again: the cave, the flickering lights, Mads's body dropping into the bunker. An old woman with a scar under her eye tells Jonas that in this world Mikkel never went back, so Jonas was never born, and that this world will still fall apart because of him and Martha. In 1888, an older, scarred Martha walks into a workshop with \"Tannhaus\" on the door and finds the Stranger."
 ],
 "3.2":[
- "In 1888 the stranger is stranded with Bartosz, Magnus and Franziska. He refuses to trust this Martha. She tells the others that Jonas is Adam.",
- "In 1987 Katharina, searching for Mikkel, discovers the asylum nurse is her own mother, Helene Albers, and promises old Ulrich she'll get him out. A scarred man murders Claudia's secretary.",
- "In 2020 after the apocalypse, Claudia cares for a dying Regina, records tapes and starts the string wall. Peter and Elisabeth search the ruins, and a teenage Noah approaches Elisabeth. Tronte smothers Regina. In 2053 Charlotte is living with grown-up Elisabeth. In the other world, Jonas meets the old woman again. Her name is Eva, an older Martha, and she tells him the ends are fixed: her world's apocalypse comes in three days."
+ "1888: the Stranger is stuck with Bartosz, Magnus and Franziska. He won't trust this Martha. She tells the others Jonas is Adam.",
+ "In 1987, Katharina, hunting for Mikkel, discovers the asylum nurse is her own mother, Helene Albers, and promises Old Ulrich she'll get him out. A scarred man murders Claudia's secretary.",
+ "In 2020, after the apocalypse, Claudia looks after a dying Regina, records her tapes and starts the string wall. Peter and Elisabeth search the ruins, and a teenage Noah walks up to Elisabeth. Tronte smothers Regina. In 2053, Charlotte is living with grown-up Elisabeth. In the other world, Jonas meets the old woman again. Her name is Eva, she's an older Martha, and she tells him the ends are fixed: her world's apocalypse comes in three days."
 ],
 "3.3":[
- "In 1888 the Unknown stops blind Gustav Tannhaus's carriage and kills him before he can tell the world about the time travellers. Bartosz fights the stranger. Martha insists the stranger once came to her world, which he doesn't remember, then slips away using a second orb.",
- "In the other world Ulrich identifies the body as Mads and walks off the case. Old Helge confesses to the murder. Eva tells Jonas that he and Martha are \"Adam and Eva\". Out of his hearing, she says Martha must die so others can live. Jonas takes young Martha through a cave door marked \"Erit Lux\" and out into a future desert, where a middle-aged Martha greets them.",
- "In 2053 the scarred Martha walks into Adam's chamber. Did she give it to Jonas? She nods."
+ "In 1888, the Unknown stops blind Gustav Tannhaus's carriage and kills him before he can tell the world about the time travellers. Bartosz fights the Stranger. Martha insists the Stranger once came to her world, which he doesn't remember, then slips away with a second orb.",
+ "In the other world, Ulrich identifies the body as Mads and walks off the case. Old Helge confesses to the murder. Eva tells Jonas that he and Martha are \"Adam and Eva\". When he's out of earshot she says Martha has to die so others can live. Jonas takes young Martha through a cave door marked \"Erit Lux\" and out into a future desert, where a middle-aged Martha greets them.",
+ "In 2053, the scarred Martha walks into Adam's chamber. Did she give it to Jonas? She nods."
 ],
 "3.4":[
- "In 1954 a scarred man gives young Tronte a bracelet that belonged to his missing mother, Agnes. Hannah, living as \"Katharina\", has an affair with Egon and gets pregnant. At a clinic she gives her St. Christopher medal to a girl named Helene Albers. Doris asks Egon for a divorce. The scarred man signs off the permit for the nuclear plant.",
- "In 2053 Magnus confronts Martha about abandoning them in 1888. Adam tells her that her unborn son is \"the Origin\", the bridge between the two worlds. Agnes walks into the God particle; a young woman, Silja, hugs her goodbye.",
- "In the other world's 2052, the older Martha shows young Martha names crossed off a wall and admits she lied about saving both worlds. She draws a family line that loops back on itself, and Noah speaks of an unending circle. In 2019, Jonas and young Martha sleep together."
+ "In 1954, a scarred man gives young Tronte a bracelet that belonged to his missing mum, Agnes. Hannah, living as \"Katharina\", has an affair with Egon and gets pregnant. At a clinic she gives her St. Christopher medal to a girl named Helene Albers. Doris asks Egon for a divorce. The scarred man signs off the nuclear plant's building permit.",
+ "In 2053, Magnus has words with Martha about dumping them in 1888. Adam tells her that her unborn son is \"the Origin\", the bridge between the two worlds. Agnes walks into the God particle, and a young woman, Silja, hugs her goodbye.",
+ "In the other world's 2052, the older Martha shows young Martha a wall of crossed-out names and admits she lied about saving both worlds. She draws a family tree that loops back into itself, and Noah talks about an endless circle. In 2019, Jonas and young Martha sleep together."
 ],
 "3.5":[
- "In 2020 Claudia buries Regina, then meets her other-world self, who urges her to Eva's side. A man kills Peter, and Elisabeth kills him with a fire extinguisher. In 2053, Adam tells Charlotte to wait one more day. Elisabeth and Charlotte suit up and walk toward the God particle.",
- "In 1987 Tannhaus gives teenage Charlotte the watch engraved \"For Charlotte\". His son's family died in a car crash, and his granddaughter's body was never found. Charlotte meets Peter, new in town. Katharina plans to free old Ulrich, but Helene, not knowing who she is, kills her by the lake. The medal stays on the shore.",
- "In the other world, Martha cuts herself on a fence just where the older Martha had a scratch, and Jonas sees that events repeat: Eva lied. He confronts Eva. The Martha who brought him to her world says sorry and shoots him. Dying, he presses the medal into young Martha's hand."
+ "In 2020, Claudia buries Regina, then meets her other-world self, who tries to recruit her to Eva's side. A man kills Peter, and Elisabeth kills him with a fire extinguisher. In 2053, Adam tells Charlotte to wait one more day. Elisabeth and Charlotte suit up and walk toward the God particle.",
+ "In 1987, Tannhaus gives teen Charlotte the watch engraved \"For Charlotte\". His son's family died in a car crash, and his granddaughter's body was never found. Charlotte meets Peter, the new kid in town. Katharina plans to break Old Ulrich out, but Helene, not knowing who she is, kills her by the lake. The medal stays on the shore.",
+ "In the other world, Martha cuts herself on a fence exactly where the older Martha has a scratch, and Jonas realizes everything repeats: Eva lied. He confronts Eva. The Martha who brought him to her world says sorry and shoots him. Dying, he presses the medal into young Martha's hand."
 ],
 "3.6":[
- "In 1888 the stranger burns a letter from Martha: sacrifices must be made. In the other world it's November 8, 2019. Aleksander confesses his name is Boris Niewald, the barrels are opened, and the apocalypse arrives. Martha leaves with an older Magnus and Franziska, and Bartosz is left behind.",
- "In 2020 Claudia finds teenage Jonas alive at the ruined plant. In this branch, no other Martha ever took him. He wants to save Martha and Mikkel.",
- "On June 21, 1986, the three scarred men throw switches at both plants and cause the incident. In 2053 Adam explains that it will take both apocalypses to destroy the Origin. He takes Martha's medal and pulls the lever, and the God particle swallows her."
+ "In 1888, the Stranger burns a letter from Martha: sacrifices must be made. In the other world it's November 8, 2019. Aleksander confesses his real name is Boris Niewald, the barrels get opened, and the apocalypse arrives. Martha leaves with an older Magnus and Franziska, and Bartosz gets left behind.",
+ "In 2020, Claudia finds teenage Jonas alive at the ruined plant. In this version of things, no other Martha ever came for him. He wants to save Martha and Mikkel.",
+ "June 21, 1986: the three scarred men flip switches at both plants and cause the incident. In 2053, Adam explains it'll take both apocalypses to destroy the Origin. He takes Martha's medal, pulls the lever, and the God particle swallows her whole."
 ],
 "3.7":[
- "A young Tannhaus wonders aloud whether two realities could exist at once. Then the knot is shown from the inside. In 1890 the stranger is electrocuted climbing a tower that powers the God particle, and the scars begin. Silja arrives from 2053 and meets Bartosz. They have a son, Hanno, who grows up to be Noah. Years later Silja dies giving birth to a daughter, Agnes.",
- "In 2020 a despairing young Jonas tries to hang himself. Noah cuts him down and hands him a gun. It won't fire. Time won't let him die, Noah says, and he takes Jonas to the sealed portal. Elisabeth is pregnant. In 2041 she takes newborn Charlotte back in time and leaves her with Tannhaus.",
- "Events loop through once more, each piece falling into place. In 2053, Adam realizes that destroying Martha and the child changed nothing. Then old Claudia walks in."
+ "A young Tannhaus wonders out loud whether two realities could exist at once. Then we see the whole knot from the inside. In 1890, the Stranger is electrocuted climbing a tower that powers the God particle, and that's where the scars come from. Silja arrives from 2053 and meets Bartosz. They have a son, Hanno, who grows up to be Noah. Years later Silja dies giving birth to a daughter, Agnes.",
+ "In 2020, a hopeless young Jonas tries to hang himself. Noah cuts him down and hands him a gun. It won't fire. Time won't let him die, Noah says, and takes him to the sealed portal. Elisabeth is pregnant. In 2041 she takes newborn Charlotte back in time and leaves her with Tannhaus.",
+ "Everything loops round once more, each piece clicking into place. In 2053, Adam realizes destroying Martha and the child changed absolutely nothing. Then Old Claudia walks in."
 ],
 "3.8":[
- "Claudia tells Adam the truth. There is a third world, the origin. In it Tannhaus, broken by the deaths of his son, daughter-in-law and granddaughter in a car crash, built a machine to undo them and split his world in two. Everything Adam did to destroy the knot only kept it alive. Her own aim was simpler: a world where Regina could live.",
- "During each apocalypse there is a loophole, a moment when cause and effect break. Adam gives young Jonas an orb as Martha dies, with new words: not when, but what world. Jonas reaches the other Martha moments before her world ends.",
- "Together they cross into the origin world on the night of the crash and stop the car. Everything that came from the knot fades away: Jonas and Martha, Adam and Eva, Claudia, the stranger. At a dinner party in the Kahnwald house in the origin world, Hannah says she's pregnant and likes the name Jonas."
+ "Claudia tells Adam the truth. There's a third world, the origin. In it, Tannhaus, wrecked by the deaths of his son, daughter-in-law and granddaughter in a car crash, built a machine to undo it and split his world in two. Everything Adam did to destroy the knot only kept it going. Claudia's own goal was much simpler: a world where Regina gets to live.",
+ "During each apocalypse there's a loophole, a moment where cause and effect break. Adam gives young Jonas an orb as Martha dies, with new words: not when, but what world. Jonas reaches the other Martha moments before her world ends.",
+ "Together they cross into the origin world on the night of the crash and stop the car. Everything that came from the knot fades away: Jonas and Martha, Adam and Eva, Claudia, the Stranger. At a dinner party in the Kahnwald house in the origin world, Hannah says she's pregnant and likes the name Jonas."
 ]
 };
 module.exports.STORY = STORY;
@@ -1090,78 +1090,78 @@ module.exports.PLACES = [
 // ---------- Recap tab: the season retold in time order, plus "explained" once a season is finished ----------
 // Each paragraph shows only from its episode on (ep = where the last fact in it is revealed). Our own words.
 module.exports.TIMEORDER = [
-  { s:1, y:"1953", ep:"1.8", d:"1953-11-10a", t:"November 1953. Winden is getting ready to build its nuclear power plant. On the building site, workers find two dead boys with burned-out eyes, wearing clothes nobody in 1953 could have made, with 1986 coins on red cords round their necks." },
-  { s:1, y:"1953", ep:"1.8", d:"1953-11-10b", t:"Ulrich arrives through the caves from 2019. He meets newcomer Agnes Nielsen and her son Tronte, the boy who will grow up to be his father, and young Jana, his future mother. Convinced that young Helge Doppler will become the child killer, he beats the boy with a rock and leaves him in the bunker. In the clockmaker's shop, young Tannhaus finds the jacket Ulrich left behind, with a smartphone holding a 2019 photo." },
-  { s:1, y:"1953", ep:"1.9", d:"1953-11-11", t:"An elderly woman asks young Tannhaus to build a time machine. Greta Doppler confesses to Pastor Noah that she never wanted Helge. Egon Tiedemann arrests Ulrich." },
-  { s:1, y:"1953", ep:"1.10", d:"1953-11-12", t:"Egon interrogates and beats Ulrich, now the prime suspect in a murder case from his own future. He is stuck in 1953." },
+  { s:1, y:"1953", ep:"1.8", d:"1953-11-10a", t:"November 1953. Winden is getting ready to build its nuclear plant. On the building site, workers find two dead boys with burned-out eyes, wearing clothes nobody in 1953 could have made, with 1986 coins on red cords round their necks. Not ideal." },
+  { s:1, y:"1953", ep:"1.8", d:"1953-11-10b", t:"Ulrich comes through the caves from 2019. He meets newcomer Agnes Nielsen and her little boy Tronte (his future dad) and young Jana (his future mum). Convinced young Helge Doppler will grow up to be the child killer, he beats the kid with a rock and leaves him in the bunker. Meanwhile young Tannhaus finds the jacket Ulrich left behind, with a smartphone and a 2019 photo in it." },
+  { s:1, y:"1953", ep:"1.9", d:"1953-11-11", t:"An old woman asks young Tannhaus to build her a time machine. Greta Doppler admits to Pastor Noah that she never wanted Helge. Egon Tiedemann arrests Ulrich." },
+  { s:1, y:"1953", ep:"1.10", d:"1953-11-12", t:"Egon interrogates and beats Ulrich, who is now prime suspect in a murder case from his own future. Ulrich is stuck in 1953." },
 
-  { s:1, y:"1986", ep:"1.3", d:"1986-08", t:"In the summer an incident at the plant is quietly covered up. Claudia Tiedemann becomes plant director, and Bernd Doppler hands her the key to yellow barrels hidden in the caves." },
-  { s:1, y:"1986", ep:"1.6", d:"1986-10", t:"Teenage Ulrich and Katharina tie Regina to a tree by the caves and leave her there. She screams at something in the dark." },
-  { s:1, y:"1986", ep:"1.7", d:"1986-11-01", t:"Behind the missing children is Helge Doppler, now a guard at the plant. Working with Noah, he takes boys through the bunker. Ulrich's little brother Mads vanishes in November and is never found." },
-  { s:1, y:"1986", ep:"1.3", d:"1986-11-05", t:"On 5 November, Mikkel Nielsen walks out of the caves, from 2019. He ends up in hospital in the care of nurse Ines Kahnwald. Birds fall from the sky and 33 sheep die on a farm. Old Tannhaus finishes a brass device identical to the Stranger's." },
-  { s:1, y:"1986", ep:"1.5", d:"1986-11-07", t:"Pastor Noah visits Mikkel in hospital. Teen Hannah tells the police that Ulrich raped Katharina, and Egon arrests him. The Stranger visits Tannhaus to talk about time." },
-  { s:1, y:"1986", ep:"1.7", d:"1986-11-09", t:"Jonas comes through the caves on 8 November and finds Mikkel in hospital. The Stranger warns him: Mikkel grows up to be Michael, Jonas's father, so taking him home would erase Jonas himself." },
-  { s:1, y:"1986", ep:"1.8", d:"1986-11-10", t:"The Stranger tells Tannhaus he came from the future to destroy the wormhole, and shows him a broken device bearing Tannhaus's own initials." },
-  { s:1, y:"1986", ep:"1.9", d:"1986-11-11", t:"A wounded man buries a gun and two passports in false names. Bernd admits to Claudia that the summer incident leaked radiation. She hires the man, who now calls himself Aleksander, and he seals the cave door." },
-  { s:1, y:"1986", ep:"1.10", d:"1986-11-12", t:"On 12 November everything meets. Old Helge, come from 2019, tries to stop his younger self and dies when their cars collide. Helge straps Jonas into the chair, and the Stranger reveals that he is Jonas, from the future. Ines adopts Mikkel and names him Michael Kahnwald. A wormhole opens: young Helge from 1953 lands in 1986, and Jonas is thrown forward." },
+  { s:1, y:"1986", ep:"1.3", d:"1986-08", t:"Summer: an incident at the plant gets quietly covered up. 1986 Claudia becomes plant boss, and Bernd Doppler hands her the key to yellow barrels hidden in the caves." },
+  { s:1, y:"1986", ep:"1.6", d:"1986-10", t:"Teen Ulrich and Katharina tie Regina to a tree by the caves and leave her there. She screams at something in the dark." },
+  { s:1, y:"1986", ep:"1.7", d:"1986-11-01", t:"Behind the missing kids is 1986 Helge, now a guard at the plant. Working with Noah, he takes boys through the bunker. Ulrich's little brother Mads vanishes in November and is never found." },
+  { s:1, y:"1986", ep:"1.3", d:"1986-11-05", t:"November 5: Mikkel walks out of the caves, from 2019. He ends up in hospital, looked after by nurse Ines Kahnwald. Birds drop from the sky and 33 sheep die on a farm. Old Tannhaus finishes a brass gadget identical to the Stranger's." },
+  { s:1, y:"1986", ep:"1.5", d:"1986-11-07", t:"Pastor Noah visits Mikkel in hospital. Teen Hannah tells the police Ulrich raped Katharina, and Egon arrests him. The Stranger drops by Tannhaus's shop to talk about time." },
+  { s:1, y:"1986", ep:"1.7", d:"1986-11-09", t:"Jonas comes through the caves on November 8 and finds Mikkel in hospital. The Stranger warns him: Mikkel grows up to be Michael, Jonas's dad, so taking him home would erase Jonas himself." },
+  { s:1, y:"1986", ep:"1.8", d:"1986-11-10", t:"The Stranger tells Tannhaus he's from the future and wants to blow up the wormhole, then shows him a broken gadget with Tannhaus's own initials on it." },
+  { s:1, y:"1986", ep:"1.9", d:"1986-11-11", t:"A wounded man buries a gun and two passports with fake names. Bernd admits to Claudia that the summer incident leaked radiation. She hires the man, who now goes by Aleksander, and he seals the cave door." },
+  { s:1, y:"1986", ep:"1.10", d:"1986-11-12", t:"November 12: everything collides. Old Helge, from 2019, tries to stop his younger self and dies when their cars smash into each other. 1986 Helge straps Jonas into the chair, and the Stranger reveals he's Jonas, from the future. Ines adopts Mikkel and names him Michael Kahnwald. A wormhole opens: young Helge from 1953 lands in 1986, and Jonas gets flung forward." },
 
-  { s:1, y:"2019", ep:"1.1", d:"2019-06-21", t:"In June, Michael Kahnwald hangs himself in his attic, leaving a sealed letter not to be opened before 4 November at 22:13. In October, Erik Obendorf goes missing." },
-  { s:1, y:"2019", ep:"1.1", d:"2019-11-04a", t:"On 4 November, Jana tells Ulrich that everything is repeating itself. That night the teenagers go to the caves, and Mikkel disappears. The next morning a boy's body turns up in the forest: burned eyes, burst eardrums, 1980s clothes. It isn't Mikkel." },
-  { s:1, y:"2019", ep:"1.10", d:"2019-11-04b", t:"That same night, in the bunker, Peter Doppler sees a flash and a boy's body falls through. Tronte and an old woman named Claudia have him leave it where it must be found." },
-  { s:1, y:"2019", ep:"1.2", d:"2019-11-05", t:"A stranger checks into room 8 of the Waldhotel and covers the walls with notes on time. Ulrich finds a sealed steel door in the caves marked with a radiation sign." },
-  { s:1, y:"2019", ep:"1.5", d:"2019-11-07", t:"Yasin Friese goes missing after a hooded man tells him \"Noah sent me.\" Through Regina, the Stranger gets Michael's letter to Jonas: Michael was Mikkel, who fell from 2019 into 1986." },
-  { s:1, y:"2019", ep:"1.6", d:"2019-11-08", t:"Jonas follows a red thread to a door marked \"Sic Mundus Creatus Est\" and goes through. Ulrich identifies the dead boy as his brother Mads, missing since 1986 and not a day older." },
-  { s:1, y:"2019", ep:"1.7", d:"2019-11-09", t:"Charlotte finds the caves run under the forest road near the Doppler cabin. Noah chalks two dates from 1953 on the bunker wall. Ulrich chases old Helge into the caves." },
-  { s:1, y:"2019", ep:"1.10", d:"2019-11-12", t:"Charlotte finds a 1953 newspaper with Ulrich's photo as a suspected child murderer. Jonas burns his father's letter. Noah tells Bartosz that Claudia is his enemy and recruits him. The Stranger loads radioactive material into his device at Tannhaus's shop to destroy the wormhole." },
+  { s:1, y:"2019", ep:"1.1", d:"2019-06-21", t:"June: Michael Kahnwald hangs himself in his attic, leaving a sealed letter not to be opened before November 4 at 22:13. October: Erik Obendorf goes missing." },
+  { s:1, y:"2019", ep:"1.1", d:"2019-11-04a", t:"November 4: Jana tells Ulrich everything is repeating itself. That night the teens go to the caves, and Mikkel disappears. Next morning a dead boy turns up in the forest: burned eyes, burst eardrums, 80s clothes. Not Mikkel." },
+  { s:1, y:"2019", ep:"1.10", d:"2019-11-04b", t:"Same night, in the bunker: Peter Doppler sees a flash and a boy's body drops out of nowhere. Tronte and an old woman named Claudia have him leave it where it must be found." },
+  { s:1, y:"2019", ep:"1.2", d:"2019-11-05", t:"A scarred Stranger checks into room 8 of the Waldhotel and covers the walls in notes about time. Ulrich finds a steel door in the caves with a radiation sign on it." },
+  { s:1, y:"2019", ep:"1.5", d:"2019-11-07", t:"Yasin Friese goes missing after a hooded man tells him \"Noah sent me.\" Through Regina, the Stranger gets Michael's letter to Jonas. The bombshell: Michael was Mikkel, who fell from 2019 into 1986." },
+  { s:1, y:"2019", ep:"1.6", d:"2019-11-08", t:"Jonas follows a red thread to a door marked \"Sic Mundus Creatus Est\" and walks through. Ulrich realizes the dead boy is his brother Mads, missing since 1986 and not a day older." },
+  { s:1, y:"2019", ep:"1.7", d:"2019-11-09", t:"Charlotte finds out the caves run under the forest road near the Doppler cabin. Noah chalks two dates from 1953 on the bunker wall. Ulrich chases Old Helge into the caves." },
+  { s:1, y:"2019", ep:"1.10", d:"2019-11-12", t:"Charlotte finds a 1953 newspaper with Ulrich's photo in it, as a suspected child killer. Jonas burns his dad's letter. Noah tells Bartosz Claudia is the enemy and signs him up. The Stranger loads radioactive stuff into his gadget at Tannhaus's shop to blow up the wormhole." },
 
-  { s:1, y:"2052", ep:"1.10", d:"2052-a", t:"Jonas wakes in a ruined, radioactive Winden. A masked soldier knocks him out: \"Welcome to the future.\"" },
+  { s:1, y:"2052", ep:"1.10", d:"2052-a", t:"Jonas wakes up in a ruined, radioactive Winden. A masked soldier knocks him out: \"Welcome to the future.\"" },
 
-  { s:2, y:"1921", ep:"2.1", d:"1921-06-21", t:"June 1921. Members of Sic Mundus are digging in the caves. Young Noah kills one of them, an older man, with a pickaxe." },
-  { s:2, y:"1921", ep:"2.4", d:"1921-06-23", t:"Jonas, thrown back from 2053, collapses in a field. Two men carry him into town, where Erna gives him food and a room. Next day he meets young Noah." },
-  { s:2, y:"1921", ep:"2.4", d:"1921-06-24", t:"Beneath the church, the leader of Sic Mundus shows Jonas his scar. Adam is Jonas, grown old." },
-  { s:2, y:"1921", ep:"2.5", d:"1921-06-25a", t:"Adam offers Jonas a way to stop his father's suicide, and sends him to June 2019." },
-  { s:2, y:"1921", ep:"2.6", d:"1921-06-25b", t:"Adam holds Martha's St. Christopher medal. An older Magnus stands with him." },
-  { s:2, y:"1921", ep:"2.8", d:"1921-06-27", t:"Noah turns his gun on Adam, who tells him Charlotte is Elisabeth's daughter and also her mother. Noah's sister Agnes shoots him dead." },
+  { s:2, y:"1921", ep:"2.1", d:"1921-06-21", t:"June 1921. Sic Mundus members are digging in the caves. Young Noah kills one of them, an older man, with a pickaxe." },
+  { s:2, y:"1921", ep:"2.4", d:"1921-06-23", t:"Jonas, flung back from 2053, collapses in a field. Two men carry him into town, where Erna gives him food and a room. Next day he meets young Noah." },
+  { s:2, y:"1921", ep:"2.4", d:"1921-06-24", t:"Under the church, the leader of Sic Mundus shows Jonas his scar. Adam is Jonas. Old Jonas." },
+  { s:2, y:"1921", ep:"2.5", d:"1921-06-25a", t:"Adam offers Jonas a way to stop his dad's suicide, and sends him to June 2019." },
+  { s:2, y:"1921", ep:"2.6", d:"1921-06-25b", t:"Adam holds Martha's St. Christopher medal. An older Magnus stands beside him." },
+  { s:2, y:"1921", ep:"2.8", d:"1921-06-27", t:"Noah pulls his gun on Adam, who tells him Charlotte is Elisabeth's daughter and also her mother. Noah's sister Agnes shoots him dead." },
 
-  { s:2, y:"1954", ep:"2.2", d:"1954-06-01", t:"The old woman, Claudia's older self, buries a time machine in the forest for her younger self to find in 1987." },
-  { s:2, y:"1954", ep:"2.3", d:"1954-06-23", t:"Helge, missing for seven months, walks home and won't speak. Agnes and Doris begin an affair. The older Claudia gives Tannhaus a copy of his own book. Noah shoots her at the Doppler cabin; pages missing from her notebook mention Charlotte, and Noah lies to Adam about them." },
-  { s:2, y:"1954", ep:"2.7", d:"1954-06-26", t:"Egon recognises the dead woman, and Helge calls her \"the White Devil\". Hannah arrives from 2020 posing as Katharina, visits Ulrich in the asylum, and decides to stay." },
+  { s:2, y:"1954", ep:"2.2", d:"1954-06-01", t:"The old woman, Old Claudia, buries a time machine in the forest for her younger self to dig up in 1987." },
+  { s:2, y:"1954", ep:"2.3", d:"1954-06-23", t:"Helge, missing for seven months, walks home and won't say a word. Agnes and Doris start an affair. Old Claudia gives Tannhaus a copy of his own book. Noah shoots her at the Doppler cabin; the missing pages from her notebook mention Charlotte, and Noah lies to Adam about them." },
+  { s:2, y:"1954", ep:"2.7", d:"1954-06-26", t:"Egon recognizes the dead woman, and Helge calls her \"the White Devil\". Hannah arrives from 2020 calling herself Katharina, visits Ulrich in the asylum, and decides to stay." },
 
-  { s:2, y:"1987", ep:"2.2", d:"1987-06-22", t:"June 1987. An old woman reclaims the Tiedemanns' dog and tells Claudia she is her future self: stop Adam. Claudia digs up the time machine her older self buried. Egon, dying of cancer, visits an asylum inmate called the Inspector, the man who attacked Helge in 1953, now old. Regina is engaged to Aleksander. Hannah and the Stranger, come from 2020, watch Mikkel at dinner with Ines." },
-  { s:2, y:"1987", ep:"2.3", d:"1987-06-23", t:"The Inspector tells Egon he is Ulrich. Tannhaus tells Claudia he has been waiting for her: his book existed before he wrote it." },
-  { s:2, y:"1987", ep:"2.5", d:"1987-06-25", t:"Old Ulrich escapes and finds Mikkel, but Ines drugs him and he is caught. Bernd's data shows the 1986 incident fits the Higgs mechanism. Martha, Magnus, Franziska and Bartosz arrive from 2020." },
-  { s:2, y:"1987", ep:"2.7", d:"1987-06-26", t:"Egon dies after a struggle with Claudia over a phone: \"You are the White Devil.\" Jonas, a year older, finds Claudia, and they leave for the future." },
+  { s:2, y:"1987", ep:"2.2", d:"1987-06-22", t:"June 1987. An old woman picks up the Tiedemanns' dog and tells 1987 Claudia she's her future self: stop Adam. Claudia digs up the time machine her older self buried. Egon, sick with cancer, visits an asylum inmate called the Inspector, the man who attacked Helge in 1953, now old. Regina is engaged to Aleksander. Hannah and the Stranger, visiting from 2020, watch Mikkel eat dinner with Ines." },
+  { s:2, y:"1987", ep:"2.3", d:"1987-06-23", t:"The Inspector tells Egon he's Ulrich. Tannhaus tells Claudia he's been waiting for her: his book existed before he wrote it." },
+  { s:2, y:"1987", ep:"2.5", d:"1987-06-25", t:"Old Ulrich breaks out and finds Mikkel, but Ines drugs him and he's caught. Bernd's data shows the 1986 incident fits the Higgs mechanism. Martha, Magnus, Franziska and Bartosz turn up from 2020." },
+  { s:2, y:"1987", ep:"2.7", d:"1987-06-26", t:"Egon dies after a struggle with Claudia over a phone: \"You are the White Devil.\" Jonas, a year older, finds Claudia, and off they go to the future." },
 
-  { s:2, y:"2019", ep:"2.6", d:"2019-06-20", t:"20 June 2019, the day before Michael's death. Jonas, sent from 1921, tells Michael he knows he is Mikkel. Michael says that on 4 November an older Jonas led him through the passage. Old Claudia tells Jonas that Adam lied, and that she has seen a world without him. Michael writes his letter. That night young Jonas and Martha sleep together, and on a swing Ulrich and Hannah's affair begins." },
+  { s:2, y:"2019", ep:"2.6", d:"2019-06-20", t:"June 20, 2019, the day before Michael dies. Jonas, sent from 1921, tells Michael he knows he's Mikkel. Michael says that on November 4 an older Jonas led him through the passage. Old Claudia tells Jonas that Adam lied, and that she's seen a world without him. Michael writes his letter. That night young Jonas and Martha sleep together, and on a swing Ulrich and Hannah's affair begins." },
 
-  { s:2, y:"2020", ep:"2.1", d:"2020-06-20", t:"June 2020, six months on. Elisabeth recognises Noah in a photo dated 8 January 1921: he hasn't aged. Adam tells Noah the apocalypse must happen." },
-  { s:2, y:"2020", ep:"2.1", d:"2020-06-21", t:"A task force under Clausen arrives in Winden. Regina refuses hospital care. The Stranger stops Hannah's suicide attempt and shows her he is Jonas." },
-  { s:2, y:"2020", ep:"2.3", d:"2020-06-23", t:"Claudia, from 1987, sees her daughter Regina in 2020, losing her hair." },
-  { s:2, y:"2020", ep:"2.4", d:"2020-06-24", t:"Clausen confronts Aleksander about the name he used to have. Claudia learns that Egon dies on 26 June 1987. Katharina learns Mikkel is alive in another time. Martha, Magnus and Franziska take Bartosz's time machine." },
-  { s:2, y:"2020", ep:"2.5", d:"2020-06-25", t:"Charlotte tells the Stranger that Tannhaus isn't her real grandfather. Noah tells her he is her father." },
-  { s:2, y:"2020", ep:"2.7", d:"2020-06-26", t:"Clausen arrests Aleksander: the real Aleksander was Clausen's brother. Martha learns the Stranger is Jonas. Hannah leaves for 1954." },
-  { s:2, y:"2020", ep:"2.8", d:"2020-06-27", t:"27 June 2020. Elisabeth finds polaroids of herself, Noah and baby Charlotte. The Stranger locks Martha in the bunker, and Claudia takes Regina away. Katharina goes into the caves with the time machine. Adam shoots Martha in front of young Jonas. Another Martha appears (\"The question isn't when, but what world\") and takes Jonas away. The apocalypse hits, and through a portal Elisabeth in 2053 and Charlotte in 2020 face each other." },
+  { s:2, y:"2020", ep:"2.1", d:"2020-06-20", t:"June 2020, six months on. Elisabeth recognizes Noah in a photo dated January 8, 1921: he hasn't aged a day. Adam tells Noah the apocalypse has to happen." },
+  { s:2, y:"2020", ep:"2.1", d:"2020-06-21", t:"A task force led by Clausen rolls into Winden. Regina refuses hospital. The Stranger stops Hannah from shooting herself and shows her he's Jonas." },
+  { s:2, y:"2020", ep:"2.3", d:"2020-06-23", t:"1987 Claudia sees her daughter Regina in 2020, losing her hair." },
+  { s:2, y:"2020", ep:"2.4", d:"2020-06-24", t:"Clausen grills Aleksander about the name he used to have. 1987 Claudia learns Egon dies on June 26, 1987. Katharina learns Mikkel is alive in another time. Martha, Magnus and Franziska take Bartosz's time machine." },
+  { s:2, y:"2020", ep:"2.5", d:"2020-06-25", t:"Charlotte tells the Stranger Tannhaus isn't really her grandad. Then Noah tells her he's her father." },
+  { s:2, y:"2020", ep:"2.7", d:"2020-06-26", t:"Clausen arrests Aleksander: the real Aleksander was Clausen's brother. Martha finds out the Stranger is Jonas. Hannah leaves for 1954." },
+  { s:2, y:"2020", ep:"2.8", d:"2020-06-27", t:"June 27, 2020. Elisabeth finds polaroids of herself, Noah and baby Charlotte. The Stranger locks Martha in the bunker, and Claudia takes Regina away. Katharina heads into the caves with the time machine. Adam shoots Martha in front of young Jonas. Another Martha appears (\"The question isn't when, but what world\") and takes Jonas. The apocalypse hits, and through a portal Old Elisabeth in 2053 and Charlotte in 2020 stare at each other." },
 
-  { s:2, y:"2052", ep:"2.1", d:"2052-b", t:"In the ruins, Jonas hears Claudia's tapes about the God particle. Elisabeth Doppler leads the survivors." },
-  { s:2, y:"2053", ep:"2.2", d:"2053-06-21", t:"In 2053 Jonas tries to stabilise the God particle, but the diesel runs out. Elisabeth's people catch him in the forbidden zone. A girl, Silja, frees him; he refuels the particle and steps in." }
+  { s:2, y:"2052", ep:"2.1", d:"2052-b", t:"In the ruins, Jonas hears Claudia's tapes about the God particle. Elisabeth Doppler runs what's left of the survivors." },
+  { s:2, y:"2053", ep:"2.2", d:"2053-06-21", t:"2053: Jonas tries to keep the God particle stable, but the diesel runs out. Elisabeth's people catch him in the forbidden zone. A girl, Silja, lets him go; he refuels the particle and steps in." }
 ];
 module.exports.EXPLAINED = {
   1: { ep:"1.10", parts: [
-    { h:"Every 33 years", t:"1953, 1986, 2019 and 2052 are each 33 years apart. The passage in the caves joins them, which is why the same things keep happening to the same families a generation apart." },
-    { h:"Mikkel is the start of his own story", t:"Mikkel falls from 2019 into 1986, grows up as Michael Kahnwald, becomes Jonas's father and kills himself in 2019, months before his younger self disappears. Neither event causes the other first: they hold each other up in a closed loop." },
-    { h:"Trying to fix it is what causes it", t:"Ulrich goes back to stop the killer and ends up attacking a child and becoming the suspect in 1953. The Stranger warns Jonas not to change anything, then sets off the events he meant to stop. Old Helge tries to stop his younger self and dies doing it. Every attempt to change the past turns out to be part of it." },
-    { h:"Who took the children", t:"Helge Doppler, guided by Noah, took boys through the bunker for Noah's experiments with the chair and the device. Mads died in one of them, and his body was thrown 33 years forward into 2019, which is why he is found unchanged. The two boys found dead in 1953 wear modern clothes, so they were almost certainly sent back from a later time too." },
-    { h:"A machine nobody invented", t:"Tannhaus's device matches the broken one the Stranger carries, which bears Tannhaus's own initials. The machine seems to exist only because it already existed: there may be no first moment when anyone designed it." },
-    { h:"Who the Stranger is", t:"The Stranger is Jonas, older, back from the future to close the wormhole and undo what happened. By the end of the season his plan has not saved anything. Young Jonas is thrown to 2052 and finds Winden destroyed." },
-    { h:"Questions the season leaves open", t:"What destroys Winden before 2052? Who is Noah, and what is he building? Who is the old woman called Claudia, and why is Noah at war with her? Can Ulrich get home from 1953, and can Jonas get back from 2052?" }
+    { h:"Every 33 years", t:"1953, 1986, 2019 and 2052 are each 33 years apart, and the passage in the caves connects them. That's why the same stuff keeps happening to the same families, one generation apart." },
+    { h:"Mikkel is the start of his own story", t:"Mikkel falls from 2019 into 1986, grows up as Michael Kahnwald, becomes Jonas's dad, and kills himself in 2019, months before his younger self even disappears. Neither thing happens \"first\". They hold each other up in a closed loop. Head hurting yet?" },
+    { h:"Trying to fix it is what causes it", t:"Ulrich goes back to stop the killer and ends up attacking a kid and becoming the suspect in 1953. The Stranger tells Jonas not to change anything, then sets off the very things he wanted to stop. Old Helge tries to stop his younger self and dies doing it. Every attempt to change the past turns out to be part of it." },
+    { h:"Who took the children", t:"1986 Helge, steered by Noah, took boys through the bunker for Noah's experiments with the chair and the gadget. Mads died in one of them, and his body got flung 33 years forward into 2019, which is why he's found not a day older. The two dead boys in 1953 are wearing modern clothes, so they were almost certainly sent back from a later time too." },
+    { h:"A machine nobody invented", t:"Tannhaus's gadget matches the broken one the Stranger carries, which has Tannhaus's own initials on it. The machine seems to exist only because it already existed. There may never have been a first moment when anyone actually designed it." },
+    { h:"Who the Stranger is", t:"The Stranger is Jonas, older, back from the future to close the wormhole and undo the whole mess. By the end of the season his plan hasn't saved anything. Young Jonas gets flung to 2052 and finds Winden wrecked." },
+    { h:"Questions the season leaves open", t:"What destroys Winden before 2052? Who is Noah, and what is he building? Who is the old woman called Claudia, and why is Noah at war with her? Can Ulrich get home from 1953? Can Jonas get back from 2052?" }
   ]},
   2: { ep:"2.8", parts: [
-    { h:"Two sides of the same loop", t:"Adam, the leader of Sic Mundus, is Jonas grown old. He wants the apocalypse to happen and steers people towards it. Old Claudia works against him. She warns her younger self to stop Adam, and tells Jonas that Adam lied." },
-    { h:"Jonas causes his father's suicide", t:"Jonas goes back to June 2019 to stop Michael killing himself. His visit is what makes Michael write the letter and do it. Trying to prevent it is part of how it happens, the same rule Season 1 set up." },
-    { h:"More things with no origin", t:"Tannhaus's book reaches him from the older Claudia before he has written it. The time machine Claudia digs up in 1987 was buried by her older self. Charlotte is Elisabeth's daughter and also her mother. Each exists only because it already did." },
-    { h:"Why the old woman matters", t:"The old woman is Claudia, travelling through time to undo Adam's plan. Noah kills her in 1954, but she has already set her younger self on the same path. That is why Noah and Adam call her their enemy." },
-    { h:"The apocalypse", t:"Almost everyone spends the season trying to stop the apocalypse of 27 June 2020. It happens anyway. Elisabeth in 2053 and Charlotte in 2020 meet through the portal it leaves." },
-    { h:"Questions the season leaves open", t:"Who is the second Martha, and what did she mean by \"what world\"? Where has she taken Jonas? What is Adam's paradise? Where has Katharina gone? What happens to Hannah in 1954 and Ulrich in the asylum?" }
+    { h:"Two sides of the same loop", t:"Adam, the leader of Sic Mundus, is Jonas, grown old. He wants the apocalypse to happen and nudges everyone toward it. Old Claudia works against him: she warns her younger self to stop Adam, and tells Jonas that Adam lied." },
+    { h:"Jonas causes his dad's suicide", t:"Jonas goes back to June 2019 to stop Michael killing himself. His visit is exactly what makes Michael write the letter and do it. Trying to prevent it is part of how it happens, the same rule Season 1 set up. Brutal." },
+    { h:"More things with no origin", t:"Tannhaus's book reaches him from Old Claudia before he's written it. The time machine 1987 Claudia digs up was buried by her older self. Charlotte is Elisabeth's daughter AND her mother. Each one exists only because it already did." },
+    { h:"Why the old woman matters", t:"The old woman is Claudia, hopping through time to wreck Adam's plan. Noah kills her in 1954, but she's already set her younger self on the same path. That's why Noah and Adam treat her as the enemy." },
+    { h:"The apocalypse", t:"Pretty much everyone spends the season trying to stop the apocalypse of June 27, 2020. It happens anyway. Old Elisabeth in 2053 and Charlotte in 2020 meet through the portal it leaves behind." },
+    { h:"Questions the season leaves open", t:"Who is the second Martha, and what did she mean by \"what world\"? Where has she taken Jonas? What is Adam's paradise? Where did Katharina go? What happens to Hannah in 1954, and to Ulrich in the asylum?" }
   ]}
 };
 
