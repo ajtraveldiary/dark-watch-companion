@@ -194,6 +194,25 @@ select,input[type=search]{background:var(--surface-2);color:var(--ink);border:1p
 .cc-dark{border-left:3px solid var(--accent);padding:2px 0 2px 12px;color:var(--muted);line-height:1.55}
 .cc-dark b{color:var(--ink);margin-right:4px}
 .cc-ep{position:absolute;top:16px;right:16px;font-size:12px;color:var(--faint)}
+.lp-status{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--surface);margin-bottom:22px;line-height:1.55}
+.lp-status b{display:block;font-size:13px;color:var(--muted);font-weight:600;margin-bottom:2px}
+.lp-status span{font-size:17px}
+.lp-sec{font-size:20px;margin:26px 0 6px}
+.lp-sub{color:var(--muted);margin:0 0 12px;line-height:1.5}
+.lp{border:1px solid var(--line);border-radius:14px;padding:16px 14px 14px;background:var(--surface)}
+.lp.cc-new{border-color:var(--accent)}
+.lp h3{font-size:18px;margin:0 0 12px;padding-right:56px}
+.lp-ring{list-style:none;margin:0;padding:0 34px 0 0;position:relative}
+.lp-ring::after{content:"";position:absolute;right:8px;top:12px;bottom:12px;width:16px;border:2px solid var(--accent);border-left:0;border-radius:0 14px 14px 0}
+.lp-ring::before{content:"";position:absolute;right:20px;top:7px;border:6px solid transparent;border-right:9px solid var(--accent);z-index:1}
+.lp-ring li{position:relative;padding:0 0 12px 22px;line-height:1.5}
+.lp-ring li::before{content:"";position:absolute;left:4px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)}
+.lp-ring li:not(:last-child)::after{content:"";position:absolute;left:8px;top:18px;bottom:-2px;width:1px;background:var(--line)}
+.lp-ring li:last-child{padding-bottom:0}
+.lp-ring .mono{font-size:11px;color:var(--faint);margin-left:6px}
+.lp-why{margin:14px 0 0;padding:2px 0 2px 12px;border-left:3px solid var(--accent);color:var(--muted);line-height:1.55}
+.lp-out{display:grid;gap:10px}
+.lp-done summary{cursor:pointer;color:var(--muted);margin:16px 0 10px}
 .loc-list{display:grid;gap:10px}
 .loc summary{display:flex;align-items:center;justify-content:space-between;gap:10px;cursor:pointer;list-style:none}
 .loc summary::-webkit-details-marker{display:none}
@@ -471,6 +490,7 @@ svg.focusing .eg.hl .edge{opacity:1;stroke-width:3px}
   <section class="view" id="v-tree" role="tabpanel"></section>
   <section class="view" id="v-people" role="tabpanel"></section>
   <section class="view" id="v-mysteries" role="tabpanel"></section>
+  <section class="view" id="v-loop" role="tabpanel"></section>
   <section class="view" id="v-concepts" role="tabpanel"></section>
   <section class="view" id="v-travels" role="tabpanel"></section>
   <section class="view" id="v-glossary" role="tabpanel"></section>
@@ -652,7 +672,7 @@ function renderSelector(){
 }
 
 // ---------- Tabs ----------
-const TABS = [["new","What's new"],["story","Story"],["recap","Recap"],["timeline","Timeline"],["places","Locations"],["tree","Relationship tree"],["people","People"],["mysteries","Mysteries"],["concepts","Theories & concepts"],["travels","Time travel"],["glossary","Glossary"]];
+const TABS = [["new","What's new"],["story","Story"],["recap","Recap"],["loop","Loop"],["timeline","Timeline"],["places","Locations"],["tree","Relationship tree"],["people","People"],["mysteries","Mysteries"],["concepts","Theories & concepts"],["travels","Time travel"],["glossary","Glossary"]];
 function renderTabs(){
   $("#tabrow").innerHTML = TABS.map(([k,l]) => `<button role="tab" data-tab="${k}" aria-selected="${tab===k}">${l}${k==="new" && W>=0 ? '<span class="dot"></span>':''}</button>`).join("");
   document.querySelectorAll("section.view").forEach(s => s.classList.toggle("on", s.id === "v-" + tab));
@@ -1286,6 +1306,33 @@ function renderRecap(){
         : `<div class="rc-lock">Season ${sn}, explained: unlocks when you finish the season.</div>`;
     }).join("");
 }
+// ---------- Loop ----------
+function renderLoop(){
+  const el = $("#v-loop");
+  if (W < 0) { el.innerHTML = lockedMsg("the loop"); return; }
+  const L = D.LOOP;
+  const rules = L.rules.filter(r => r.ep <= V);
+  const loops = L.loops.filter(l => l.closeAt <= V).slice().reverse();
+  const out = L.outside.filter(o => o.ep <= V);
+  const open = out.filter(o => !superseded(o)).reverse();
+  const fit = out.filter(o => superseded(o)).sort((a,b) => b.until - a.until);
+  const broken = rules.some(r => r.ep === L.rules[L.rules.length-1].ep);
+  const status = broken ? "Undone, from the outside." : open.length ? `Unbroken. ${open.length} thing${open.length>1?"s":""} still look${open.length>1?"":"s"} like they don't fit.` : "Unbroken.";
+  const isNewLoop = l => l.closeAt === V || l.steps.some(x => x.ep === V);
+  el.innerHTML = `<div class="vhead"><h2>The loop</h2></div>
+    <div class="lp-status"><b>Loop status as of ${code(V)}</b><span>${status}</span></div>
+    ${rules.length ? `<h2 class="lp-sec">How it works</h2>
+    <div class="cc-list">${rules.slice().reverse().map(r => `<article class="cc ${r.ep === V ? "cc-new" : ""}"><h3>${esc(r.h)}</h3><p>${esc(r.t)}</p><div class="cc-ep mono">${code(r.ep)}</div></article>`).join("")}</div>` : ""}
+    <h2 class="lp-sec">Closed loops</h2>
+    ${loops.length ? `<div class="cc-list">${loops.map(l => `<article class="lp ${isNewLoop(l) ? "cc-new" : ""}">
+      <h3>${esc(l.h)}</h3><div class="cc-ep mono">${code(l.closeAt)}</div>
+      <ol class="lp-ring" aria-label="Loop: the last step leads back to the first">${l.steps.filter(x => x.ep <= V).map(x => `<li>${isNew(x) ? '<span class="newtag">NEW</span> ' : ""}${esc(x.t)}<span class="mono">${code(x.ep)}</span></li>`).join("")}</ol>
+      <p class="lp-why">${esc(l.why)}</p></article>`).join("")}</div>` : `<div class="empty">No closed loops yet.</div>`}
+    <h2 class="lp-sec">Doesn't fit the loop (yet)</h2>
+    <p class="lp-sub">Things that, so far, look like they come from nowhere or could break the circle.</p>
+    ${open.length ? `<div class="lp-out">${open.map(o => `<article class="cc ${o.ep === V ? "cc-new" : ""}"><h3>${esc(o.h)}</h3><p>${esc(o.t)}</p><div class="cc-ep mono">${code(o.ep)}</div></article>`).join("")}</div>` : `<div class="empty">Right now, everything fits.</div>`}
+    ${fit.length ? `<details class="lp-done" ${fit.some(o => o.until === V) ? "open" : ""}><summary>Turned out to fit (${fit.length})</summary><div class="lp-out">${fit.map(o => `<article class="cc ${o.until === V ? "cc-new" : ""}"><h3>${esc(o.h)}</h3><p class="struck">${esc(o.t)}</p><div class="turned"><b>TURNED OUT · ${code(o.until)}</b> ${esc(o.later)}</div><div class="cc-ep mono">${code(o.ep)}</div></article>`).join("")}</div></details>` : ""}`;
+}
 // ---------- Theories & concepts ----------
 function renderConcepts(){
   const el = $("#v-concepts");
@@ -1639,7 +1686,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape" && inPageFull
 
 function renderAll(){
   renderStatus(); renderSelector(); renderTabs(); updatePF();
-  renderNew(); renderStory(); renderRecap(); renderTimeline(); renderPlaces(); renderTree(); renderPeople(); renderMysteries(); renderConcepts(); renderTravels(); renderGlossary();
+  renderNew(); renderStory(); renderRecap(); renderLoop(); renderTimeline(); renderPlaces(); renderTree(); renderPeople(); renderMysteries(); renderConcepts(); renderTravels(); renderGlossary();
 }
 renderAll();
 loadBaked().then(loadShared);

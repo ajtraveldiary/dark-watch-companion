@@ -23,6 +23,7 @@ Website: https://dark-watch-companion.workdesk.workers.dev/
 - What's new: everything the latest watched episode revealed.
 - Story: a narrated, in-order summary of each episode watched, with a one-line recap and details worth noticing.
 - Recap: each season retold in time order, plus "explained" once the season is finished.
+- Loop: how Dark's time loop works, the closed loops so far, and things that don't seem to fit the loop yet.
 - Theories & concepts: the real science, philosophy and myth the show draws on (wormholes, causal loops, the bootstrap and grandfather paradoxes and more), explained in plain words.
 - Timeline: events seen so far, ordered by date.
 - Relationship tree: a family tree of the four families that grows episode by episode, with photos and roles.

@@ -1467,3 +1467,103 @@ module.exports.MERGES = [
   { from:"soldier",    into:"elisabeth", ep:"2.1" },
   { from:"oldclaudia", into:"claudia",   ep:"2.2" }
 ];
+
+// ---------- The loop ----------
+// rules: how the loop works, revealed bit by bit. loops: closed causal loops, shown only once
+// they close (closeAt); steps are in loop order and each unlocks at its own ep.
+// outside: things that feel like they don't fit the loop; `until`/`later` = the episode where
+// they turn out to fit, and how. Items with no `until` never get folded in.
+module.exports.LOOP = {
+  rules: [
+    {ep:"1.5", h:"Cause and effect can run in a circle", t:"Michael was Mikkel. The boy vanishes in 2019, grows up in 1986, becomes Jonas's dad, and dies in 2019 before his younger self even disappears. Nothing came first. The loop just... is."},
+    {ep:"1.8", h:"Every 33 years", t:"The caves connect years 33 apart: 1953, 1986, 2019, 2052. Same families, same mistakes, one generation apart. Tannhaus and the Stranger talk about this exact cycle."},
+    {ep:"1.10", h:"Trying to fix it is how it happens", t:"Ulrich goes back to stop a killer and becomes the suspect. Old Helge tries to stop his younger self and dies. The Stranger tries to end it all and helps set it off. Every attempt to change the past turns out to be part of it."},
+    {ep:"2.3", h:"Some things have no beginning", t:"A book that existed before it was written. A time machine dug up because it was buried by the person digging it up. These things aren't made, they just go round and round."},
+    {ep:"2.6", h:"Nobody has changed anything. Ever.", t:"Jonas goes back specifically to stop his dad's suicide, and his visit is the reason it happens. So far, every single trip into the past has fed the loop instead of breaking it."},
+    {ep:"2.8", h:"The end is right on schedule", t:"The notebook named June 27, 2020 long before it came. Half of Winden spent the season trying to stop it. It happened anyway, on the day."},
+    {ep:"3.1", h:"There are two of everything", t:"There's a second Winden, with its own versions of everyone, its own loop, and its own apocalypse. The two worlds are tangled into each other."},
+    {ep:"3.8", h:"A knot, and a way out", t:"Both worlds grew out of a third, origin world, split by Tannhaus's grief. The loop can't be broken from inside. It can only be undone from the origin, at the moment it began."},
+  ],
+  loops: [
+    {id:"mikkel", h:"Mikkel ↔ Michael", closeAt:"1.5", why:"Mikkel is Jonas's dad, and Jonas exists only because Mikkel got lost. Neither one comes first.", steps:[
+      {ep:"1.1", t:"Nov 4, 2019: Mikkel vanishes in the caves."},
+      {ep:"2.6", t:"Michael later says an older Jonas led him through the caves that night and told him to wait."},
+      {ep:"1.2", t:"He walks out into 1986."},
+      {ep:"1.10", t:"Ines adopts him and names him Michael Kahnwald."},
+      {ep:"1.5", t:"He grows up, marries Hannah and has a son: Jonas."},
+      {ep:"2.6", t:"June 20, 2019: Jonas, back from 1921, begs him not to do it. That visit is what makes him write the letter."},
+      {ep:"1.1", t:"June 21, 2019: Michael hangs himself. Months later his younger self vanishes in the caves..."},
+    ]},
+    {id:"machine", h:"Tannhaus's time machine", closeAt:"1.8", why:"Tannhaus copies a machine that already has his initials on it. Nobody ever designs it from scratch.", steps:[
+      {ep:"1.9", t:"1953: an old woman asks young Tannhaus to build her a time machine."},
+      {ep:"1.3", t:"1986: old Tannhaus finishes a brass gadget identical to the Stranger's."},
+      {ep:"1.8", t:"The Stranger carries a broken one with Tannhaus's own initials on it, and shows it to him."},
+      {ep:"1.8", t:"Tannhaus throws him out... then starts building."},
+    ]},
+    {id:"helge", h:"Helge, Ulrich and the missing boys", closeAt:"1.10", why:"Ulrich hurts a boy to stop a killer, and that boy is the man helping take the children. Ulrich's hunt is part of what it was hunting.", steps:[
+      {ep:"1.7", t:"1986 Helge, working for Noah, takes boys through the bunker. Mads is one of them."},
+      {ep:"1.10", t:"Mads's body lands in 2019 and is left where it must be found."},
+      {ep:"1.6", t:"Ulrich recognizes his brother and goes after whoever did it."},
+      {ep:"1.7", t:"He decides it's Helge and chases Old Helge into the caves."},
+      {ep:"1.8", t:"In 1953 he beats young Helge with a rock and leaves him in the bunker, to stop it all before it starts."},
+      {ep:"1.10", t:"Young Helge, in that bunker, gets pulled through to 1986."},
+      {ep:"2.3", t:"Noah sends him back to 1954. He walks home and won't say a word."},
+      {ep:"1.7", t:"He grows up to be the man taking boys for Noah..."},
+    ]},
+    {id:"claudiamachine", h:"Claudia's buried machine", closeAt:"2.2", why:"The time machine Claudia uses for decades came from Claudia. It was never built by anyone along the way.", steps:[
+      {ep:"2.2", t:"1954: Old Claudia buries a time machine in the garden."},
+      {ep:"2.2", t:"1987: young Claudia digs it up."},
+      {ep:"2.7", t:"She leaves 1987 with Jonas, \"to the future\"."},
+      {ep:"2.2", t:"Years of time travel later, she's the old woman with the shovel..."},
+    ]},
+    {id:"book", h:"Tannhaus's book", closeAt:"2.3", why:"He writes it because he already has it.", steps:[
+      {ep:"2.3", t:"1954: Old Claudia gives young Tannhaus a copy of his own book."},
+      {ep:"2.3", t:"1987: Tannhaus tells Claudia the book existed before he wrote it."},
+      {ep:"2.3", t:"Old Claudia, travelling back, has a copy to hand over..."},
+    ]},
+    {id:"jonas", h:"Jonas → the Stranger → Adam", closeAt:"2.4", why:"Each older Jonas pushes the younger one down the road to becoming him.", steps:[
+      {ep:"1.5", t:"The Stranger gets Michael's letter to Jonas, and Jonas heads into the caves."},
+      {ep:"1.10", t:"The Stranger is Jonas, older."},
+      {ep:"3.7", t:"In 1890 he's electrocuted climbing a tower that powers the God particle. That's where the scars come from."},
+      {ep:"2.4", t:"Adam is Jonas, older still."},
+      {ep:"2.5", t:"Adam sends young Jonas off to June 2019..."},
+    ]},
+    {id:"charlotte", h:"Charlotte ↔ Elisabeth", closeAt:"2.8", why:"Charlotte is Elisabeth's mother and her daughter. Neither one would exist without the other.", steps:[
+      {ep:"1.4", t:"Charlotte and Peter have a daughter, Elisabeth."},
+      {ep:"2.8", t:"Grown-up Elisabeth and Noah have a baby: Charlotte."},
+      {ep:"3.7", t:"In 2041 Elisabeth takes baby Charlotte back in time and leaves her with Tannhaus."},
+      {ep:"2.5", t:"Charlotte grows up thinking Tannhaus is her grandad."},
+      {ep:"1.4", t:"She marries Peter and has Elisabeth..."},
+    ]},
+    {id:"incident", h:"The 1986 incident", closeAt:"3.6", why:"Time travellers cause the event that makes their time travel possible.", steps:[
+      {ep:"1.3", t:"Summer 1986: an incident at the plant gets quietly covered up."},
+      {ep:"2.5", t:"Bernd's data shows it matches the Higgs mechanism."},
+      {ep:"3.6", t:"June 21, 1986: three scarred men from the future flip the switches that cause it..."},
+    ]},
+    {id:"family", h:"The family tree that eats itself", closeAt:"3.8", why:"Jonas and Martha are, through all these generations, their own ancestors.", steps:[
+      {ep:"1.1", t:"Hannah has a son, Jonas."},
+      {ep:"3.8", t:"Jonas and the other Martha have a son: the Unknown."},
+      {ep:"3.8", t:"The Unknown and Agnes have a son: Tronte."},
+      {ep:"1.2", t:"Tronte's son is Ulrich. Ulrich's daughter is Martha."},
+      {ep:"3.7", t:"Agnes is the daughter of Bartosz and Silja."},
+      {ep:"3.7", t:"Silja is the daughter of Hannah and Egon..."},
+    ]},
+  ],
+  outside: [
+    {ep:"1.1", h:"Old Helge's warnings", t:"In the care home, Old Helge keeps saying it's going to happen again, like he remembers the future.", until:"1.7", later:"He does, sort of: he was the man taking boys in 1986. He's lived it."},
+    {ep:"1.1", h:"The dead boy in the forest", t:"A kid in 80s clothes who isn't Mikkel, with burned-out eyes. Where did he come from?", until:"1.6", later:"It's Mads, missing since 1986 and not a day older."},
+    {ep:"1.4", h:"A watch for Charlotte", t:"Noah gives Elisabeth a pocket watch engraved for her mum. Why would he?", until:"2.8", later:"Noah is Charlotte's father, and Elisabeth is her mother as well as her daughter."},
+    {ep:"1.8", h:"The two dead boys in 1953", t:"Burned-out eyes, 1986 coins, clothes made in China, in 1953. Nobody back then could have dressed them."},
+    {ep:"1.9", h:"An old woman who wants a time machine", t:"In 1953 an elderly woman asks young Tannhaus to build one. Who is she?", until:"2.2", later:"She's Claudia, from the future."},
+    {ep:"1.10", h:"The old woman in the bunker", t:"An old woman named Claudia tells Peter and Tronte where Mads's body must be found. But Claudia runs the plant in 1986. Who is this?", until:"2.2", later:"Claudia's older self, travelling through time."},
+    {ep:"1.10", h:"The Stranger's bomb", t:"The Stranger tries to blow up the wormhole. If that works, the whole loop is finished.", until:"2.1", later:"It doesn't. It only shuts the passage and strands him."},
+    {ep:"2.2", h:"Silja helps a stranger", t:"A girl in 2053 risks her neck to free Jonas, for no clear reason.", until:"3.7", later:"Silja ends up in 1890 with Bartosz and becomes Noah and Agnes's mother."},
+    {ep:"2.5", h:"Adam's offer", t:"Adam says Jonas can go back and stop Michael's suicide. That would break the loop.", until:"2.6", later:"It can't. Jonas's visit is the reason Michael does it."},
+    {ep:"2.6", h:"A world without Jonas", t:"Old Claudia says she's seen a world without Jonas in it. If everything loops, how can that world exist?", until:"3.1", later:"It's real: a second Winden where Jonas was never born."},
+    {ep:"2.6", h:"Martha's medal", t:"Jonas finds a St. Christopher medal in the lake sand and gives it to Martha. Where did it come from?", until:"3.5", later:"Hannah gives it to young Helene in 1954, and it's left on the lake shore the day Katharina dies. No beginning, just a circle."},
+    {ep:"2.7", h:"Hannah stays in 1954", t:"Hannah picks 1954 and just... stays. Feels like a random detour.", until:"3.7", later:"Not random: her daughter Silja becomes Noah and Agnes's mother."},
+    {ep:"2.8", h:"The other Martha", t:"A Martha with different hair and a golden gadget, who asks \"what world\" instead of \"when\". She doesn't fit anything you've seen.", until:"3.1", later:"She's from the other world."},
+    {ep:"3.1", h:"A second Winden", t:"A whole other Winden, with its own loop. Which one came first?", until:"3.8", later:"Neither. Both split off from a third, origin world."},
+    {ep:"3.8", h:"The origin world", t:"Tannhaus's family dies in a car crash, in a world with no time travel at all. The one thing truly outside the knot."},
+  ],
+};

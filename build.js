@@ -23,6 +23,9 @@ const out = {
   DEATHS: D.DEATHS.map(d => { [].concat(d.by || [], typeof d.v === "string" ? [d.v] : []).forEach(id => { if (!D.CHARACTERS.some(c => c.id === id)) throw new Error("DEATHS id " + id); }); return {...d, ep:E(d.ep)}; }),
   YEARS: Object.fromEntries(Object.entries(D.YEARS).map(([id, rows]) => { if (!D.CHARACTERS.some(c => c.id === id)) throw new Error("YEARS id " + id);
     return [id, rows.map(([y, ep, t, x]) => ({y, ep:E(ep), t, until: x ? E(x.until) : undefined, later: x ? x.later : undefined}))]; })),
+  LOOP: { rules: D.LOOP.rules.map(r => ({...r, ep:E(r.ep)})),
+    loops: D.LOOP.loops.map(l => ({...l, closeAt:E(l.closeAt), steps:l.steps.map(x => ({...x, ep:E(x.ep)}))})),
+    outside: D.LOOP.outside.map(o => ({...o, ep:E(o.ep), ...(o.until ? {until:E(o.until)} : {})})) },
   CONCEPTS: D.CONCEPTS.map(c => ({...c, ep:E(c.ep), more:(c.more || []).map(m => ({...m, ep:E(m.ep)}))})),
   EXPLAINED: Object.fromEntries(Object.entries(D.EXPLAINED).map(([s,x]) => [s, {...x, ep:E(x.ep)}])),
   NOTES: Object.fromEntries(Object.entries(D.NOTES).map(([k,v]) => { const [s,n]=k.split("."); return [`S${s}E${n}`, v]; }))
@@ -147,6 +150,7 @@ Website: ${SITE}/
 - What's new: everything the latest watched episode revealed.
 - Story: a narrated, in-order summary of each episode watched, with a one-line recap and details worth noticing.
 - Recap: each season retold in time order, plus "explained" once the season is finished.
+- Loop: how Dark's time loop works, the closed loops so far, and things that don't seem to fit the loop yet.
 - Theories & concepts: the real science, philosophy and myth the show draws on (wormholes, causal loops, the bootstrap and grandfather paradoxes and more), explained in plain words.
 - Timeline: events seen so far, ordered by date.
 - Relationship tree: a family tree of the four families that grows episode by episode, with photos and roles.
